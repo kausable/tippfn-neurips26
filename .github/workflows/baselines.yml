@@ -1,0 +1,51 @@
+name: Baselines
+
+# Installs the baseline extras on Linux (TensorFlow, TabPFN, and PyTorch with
+# triton) and builds every baseline scorer in one process, which is where the
+# TensorFlow/triton LLVM clash can show up. Too heavy for every push: it
+# runs weekly, by hand, and on changes to the dependencies or the baseline code.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 4 * * 1"
+  pull_request:
+    paths:
+      - ".github/workflows/baselines.yml"
+      - "pyproject.toml"
+      - "uv.lock"
+      - "scripts/evaluate.py"
+      - "src/tippfn/baselines/**"
+
+permissions:
+  contents: read
+
+jobs:
+  baselines:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4.4.0
+      - uses: astral-sh/setup-uv@d0cc045d04ccac9d8b7881df0226f9e82c39688e  # v6.8.0
+        with:
+          enable-cache: true
+          python-version: "3.12"
+      - name: Install with the baseline extras
+        run: uv sync --extra baselines --extra tabpfn
+      - name: Build all baseline scorers in one process
+        run: |
+          uv run python - <<'PY'
+          import sys
+
+          sys.path.insert(0, "scripts")
+          import evaluate
+
+          scorers = evaluate.baseline_scorers(["ews", "bury", "zhuge", "tabpfn"], "cpu")
+          print("built scorers:", sorted(scorers))
+          PY
+      - name: Baseline parity tests (EWS, Bury et al., Zhuge et al.)
+        # TabPFN's weights need a Hugging Face login and the Huang et al. checkpoint
+        # TIPPFN_HUANG_CHECKPOINT, so those two tests are left out here.
+        env:
+          TIPPFN_BASELINES: "1"
+        run: uv run pytest tests/parity/test_baselines.py tests/test_bury_retrain.py -k "not tabpfn"

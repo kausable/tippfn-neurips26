@@ -1,0 +1,657 @@
+method,score,row,delta,auroc
+TipPFN,tippfn:fc:1-median,B-Fold,-10,0.970015625
+TipPFN,tippfn:fc:1-median,B-Fold,0,0.969375
+TipPFN,tippfn:fc:1-median,B-Fold,10,0.9682031250000002
+TipPFN,tippfn:fc:1-median,B-Fold,20,0.9645
+TipPFN,tippfn:fc:1-median,B-Fold,30,0.968
+TipPFN,tippfn:fc:1-median,B-Fold,40,0.962890625
+TipPFN,tippfn:fc:1-median,B-Fold,60,0.9454876033057852
+TipPFN,tippfn:fc:1-median,B-Fold,80,0.9185546875
+TabPFN 2.6,tabpfn:fc:1-median,B-Fold,-10,0.8216262975778547
+TabPFN 2.6,tabpfn:fc:1-median,B-Fold,0,0.8205882352941176
+TabPFN 2.6,tabpfn:fc:1-median,B-Fold,10,0.8185121107266436
+TabPFN 2.6,tabpfn:fc:1-median,B-Fold,20,0.8189446366782007
+TabPFN 2.6,tabpfn:fc:1-median,B-Fold,30,0.8076124567474048
+TabPFN 2.6,tabpfn:fc:1-median,B-Fold,40,0.794636678200692
+TabPFN 2.6,tabpfn:fc:1-median,B-Fold,60,0.7523356401384083
+TabPFN 2.6,tabpfn:fc:1-median,B-Fold,80,0.7211937716262976
+EWS var_tau,dews:w64:var_tau,B-Fold,-10,0.6780156250000001
+EWS var_tau,dews:w64:var_tau,B-Fold,0,0.7128046874999999
+EWS var_tau,dews:w64:var_tau,B-Fold,10,0.7095859375
+EWS var_tau,dews:w64:var_tau,B-Fold,20,0.6787421874999998
+EWS var_tau,dews:w64:var_tau,B-Fold,30,0.6180078124999999
+EWS var_tau,dews:w64:var_tau,B-Fold,40,0.5507578125
+EWS var_tau,dews:w64:var_tau,B-Fold,60,0.6186796875
+EWS var_tau,dews:w64:var_tau,B-Fold,80,0.6205937499999999
+Bury,bury:resample:w128:prob_tip,B-Fold,-10,0.9175
+Bury,bury:resample:w128:prob_tip,B-Fold,0,0.902921875
+Bury,bury:resample:w128:prob_tip,B-Fold,10,0.8485781250000001
+Bury,bury:resample:w128:prob_tip,B-Fold,20,0.7715104166666666
+Bury,bury:resample:w128:prob_tip,B-Fold,30,0.701578125
+Bury,bury:resample:w128:prob_tip,B-Fold,40,0.6720156249999999
+Bury,bury:resample:w128:prob_tip,B-Fold,60,0.5900165289256198
+Bury,bury:resample:w128:prob_tip,B-Fold,80,0.59560546875
+Huang,huang:resample:w64:prob_tip,B-Fold,-10,0.395125
+Huang,huang:resample:w64:prob_tip,B-Fold,0,0.4368515624999999
+Huang,huang:resample:w64:prob_tip,B-Fold,10,0.4522265625000001
+Huang,huang:resample:w64:prob_tip,B-Fold,20,0.4599999999999999
+Huang,huang:resample:w64:prob_tip,B-Fold,30,0.464578125
+Huang,huang:resample:w64:prob_tip,B-Fold,40,0.4612890624999999
+Huang,huang:resample:w64:prob_tip,B-Fold,60,0.479734375
+Huang,huang:resample:w64:prob_tip,B-Fold,80,0.45409375
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-Fold,-10,0.6950781249999999
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-Fold,0,0.6681093749999999
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-Fold,10,0.6520468750000001
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-Fold,20,0.5394375
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-Fold,30,0.4899999999999999
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-Fold,40,0.5003593749999999
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-Fold,60,0.4615867768595041
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-Fold,80,0.4884765625
+TipPFN,tippfn:fc:1-median,B-Hopf,-10,0.9468180171476877
+TipPFN,tippfn:fc:1-median,B-Hopf,0,0.9583806303586522
+TipPFN,tippfn:fc:1-median,B-Hopf,10,0.9580606206979834
+TipPFN,tippfn:fc:1-median,B-Hopf,20,0.958175341142374
+TipPFN,tippfn:fc:1-median,B-Hopf,30,0.9569979471078373
+TipPFN,tippfn:fc:1-median,B-Hopf,40,0.9571428571428572
+TipPFN,tippfn:fc:1-median,B-Hopf,60,0.9632544378698226
+TipPFN,tippfn:fc:1-median,B-Hopf,80,0.9176697530864196
+TabPFN 2.6,tabpfn:fc:1-median,B-Hopf,-10,0.8480954076183694
+TabPFN 2.6,tabpfn:fc:1-median,B-Hopf,0,0.8445354218583125
+TabPFN 2.6,tabpfn:fc:1-median,B-Hopf,10,0.8517977928088287
+TabPFN 2.6,tabpfn:fc:1-median,B-Hopf,20,0.8483446066215736
+TabPFN 2.6,tabpfn:fc:1-median,B-Hopf,30,0.8515129939480243
+TabPFN 2.6,tabpfn:fc:1-median,B-Hopf,40,0.8366678533285865
+TabPFN 2.6,tabpfn:fc:1-median,B-Hopf,60,0.7911712353150587
+TabPFN 2.6,tabpfn:fc:1-median,B-Hopf,80,0.7405482378070487
+EWS var_tau,dews:w64:var_tau,B-Hopf,-10,0.710167854123898
+EWS var_tau,dews:w64:var_tau,B-Hopf,0,0.6910276536650163
+EWS var_tau,dews:w64:var_tau,B-Hopf,10,0.6462866803526144
+EWS var_tau,dews:w64:var_tau,B-Hopf,20,0.6253471802922352
+EWS var_tau,dews:w64:var_tau,B-Hopf,30,0.6455077889143823
+EWS var_tau,dews:w64:var_tau,B-Hopf,40,0.6821760656925492
+EWS var_tau,dews:w64:var_tau,B-Hopf,60,0.646618765849535
+EWS var_tau,dews:w64:var_tau,B-Hopf,80,0.5668940949160729
+Bury,bury:resample:w128:prob_tip,B-Hopf,-10,0.9291993720565148
+Bury,bury:resample:w128:prob_tip,B-Hopf,0,0.9263977780461298
+Bury,bury:resample:w128:prob_tip,B-Hopf,10,0.8909310469750032
+Bury,bury:resample:w128:prob_tip,B-Hopf,20,0.8848810530129209
+Bury,bury:resample:w128:prob_tip,B-Hopf,30,0.8537736988286438
+Bury,bury:resample:w128:prob_tip,B-Hopf,40,0.8412631324719234
+Bury,bury:resample:w128:prob_tip,B-Hopf,60,0.7979644970414203
+Bury,bury:resample:w128:prob_tip,B-Hopf,80,0.7823302469135803
+Huang,huang:resample:w64:prob_tip,B-Hopf,-10,0.4779495230044681
+Huang,huang:resample:w64:prob_tip,B-Hopf,0,0.4421929718633015
+Huang,huang:resample:w64:prob_tip,B-Hopf,10,0.5122871633860645
+Huang,huang:resample:w64:prob_tip,B-Hopf,20,0.5132954957130782
+Huang,huang:resample:w64:prob_tip,B-Hopf,30,0.514225335104456
+Huang,huang:resample:w64:prob_tip,B-Hopf,40,0.4735297669363603
+Huang,huang:resample:w64:prob_tip,B-Hopf,60,0.481511894698708
+Huang,huang:resample:w64:prob_tip,B-Hopf,80,0.4794167371090447
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-Hopf,-10,0.7409853882381355
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-Hopf,0,0.7230769230769231
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-Hopf,10,0.694420963651733
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-Hopf,20,0.6906774544137182
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-Hopf,30,0.6667914503079336
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-Hopf,40,0.663301533631204
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-Hopf,60,0.6433609467455621
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-Hopf,80,0.6301697530864198
+TipPFN,tippfn:fc:1-median,B-Trans.,-10,0.9265318262938728
+TipPFN,tippfn:fc:1-median,B-Trans.,0,0.9342653182629388
+TipPFN,tippfn:fc:1-median,B-Trans.,10,0.948319452706722
+TipPFN,tippfn:fc:1-median,B-Trans.,20,0.9491374182034504
+TipPFN,tippfn:fc:1-median,B-Trans.,30,0.9533759666864962
+TipPFN,tippfn:fc:1-median,B-Trans.,40,0.9514425936942296
+TipPFN,tippfn:fc:1-median,B-Trans.,60,0.9445274346452168
+TipPFN,tippfn:fc:1-median,B-Trans.,80,0.9542143600416236
+TabPFN 2.6,tabpfn:fc:1-median,B-Trans.,-10,0.8348337950138504
+TabPFN 2.6,tabpfn:fc:1-median,B-Trans.,0,0.8396814404432134
+TabPFN 2.6,tabpfn:fc:1-median,B-Trans.,10,0.8282548476454294
+TabPFN 2.6,tabpfn:fc:1-median,B-Trans.,20,0.8206371191135734
+TabPFN 2.6,tabpfn:fc:1-median,B-Trans.,30,0.8140581717451525
+TabPFN 2.6,tabpfn:fc:1-median,B-Trans.,40,0.8074792243767313
+TabPFN 2.6,tabpfn:fc:1-median,B-Trans.,60,0.7929362880886427
+TabPFN 2.6,tabpfn:fc:1-median,B-Trans.,80,0.777354570637119
+EWS var_tau,dews:w64:var_tau,B-Trans.,-10,0.5449244444444444
+EWS var_tau,dews:w64:var_tau,B-Trans.,0,0.5281244444444445
+EWS var_tau,dews:w64:var_tau,B-Trans.,10,0.5256977777777778
+EWS var_tau,dews:w64:var_tau,B-Trans.,20,0.5210044444444443
+EWS var_tau,dews:w64:var_tau,B-Trans.,30,0.52976
+EWS var_tau,dews:w64:var_tau,B-Trans.,40,0.5860088888888889
+EWS var_tau,dews:w64:var_tau,B-Trans.,60,0.5254755555555556
+EWS var_tau,dews:w64:var_tau,B-Trans.,80,0.5692711111111112
+Bury,bury:resample:w128:prob_tip,B-Trans.,-10,0.8086456474320842
+Bury,bury:resample:w128:prob_tip,B-Trans.,0,0.7972189173111244
+Bury,bury:resample:w128:prob_tip,B-Trans.,10,0.7931043029942494
+Bury,bury:resample:w128:prob_tip,B-Trans.,20,0.7798681340471939
+Bury,bury:resample:w128:prob_tip,B-Trans.,30,0.766235375768392
+Bury,bury:resample:w128:prob_tip,B-Trans.,40,0.7189420979575649
+Bury,bury:resample:w128:prob_tip,B-Trans.,60,0.685789524083118
+Bury,bury:resample:w128:prob_tip,B-Trans.,80,0.5886923343739161
+Huang,huang:resample:w64:prob_tip,B-Trans.,-10,0.4683967876264129
+Huang,huang:resample:w64:prob_tip,B-Trans.,0,0.436570493753718
+Huang,huang:resample:w64:prob_tip,B-Trans.,10,0.4551606186793576
+Huang,huang:resample:w64:prob_tip,B-Trans.,20,0.46482748364069
+Huang,huang:resample:w64:prob_tip,B-Trans.,30,0.4752379535990482
+Huang,huang:resample:w64:prob_tip,B-Trans.,40,0.4273497917906008
+Huang,huang:resample:w64:prob_tip,B-Trans.,60,0.4356781677572872
+Huang,huang:resample:w64:prob_tip,B-Trans.,80,0.4569452706722188
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-Trans.,-10,0.5590422367638311
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-Trans.,0,0.5184414039262343
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-Trans.,10,0.5080309339678762
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-Trans.,20,0.4949434860202261
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-Trans.,30,0.4741225461035097
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-Trans.,40,0.4750148720999405
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-Trans.,60,0.4370008618213157
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-Trans.,80,0.3579604578563995
+TipPFN,tippfn:fc:1-median,B-Harv.,-10,0.94875
+TipPFN,tippfn:fc:1-median,B-Harv.,0,0.95
+TipPFN,tippfn:fc:1-median,B-Harv.,10,0.966875
+TipPFN,tippfn:fc:1-median,B-Harv.,20,0.969375
+TipPFN,tippfn:fc:1-median,B-Harv.,30,0.969375
+TipPFN,tippfn:fc:1-median,B-Harv.,40,0.98
+TipPFN,tippfn:fc:1-median,B-Harv.,60,0.978305785123967
+TipPFN,tippfn:fc:1-median,B-Harv.,80,0.9784722222222224
+TabPFN 2.6,tabpfn:fc:1-median,B-Harv.,-10,0.8247165532879819
+TabPFN 2.6,tabpfn:fc:1-median,B-Harv.,0,0.8401360544217686
+TabPFN 2.6,tabpfn:fc:1-median,B-Harv.,10,0.8290249433106576
+TabPFN 2.6,tabpfn:fc:1-median,B-Harv.,20,0.8287981859410429
+TabPFN 2.6,tabpfn:fc:1-median,B-Harv.,30,0.8297052154195012
+TabPFN 2.6,tabpfn:fc:1-median,B-Harv.,40,0.8356009070294783
+TabPFN 2.6,tabpfn:fc:1-median,B-Harv.,60,0.7993197278911565
+TabPFN 2.6,tabpfn:fc:1-median,B-Harv.,80,0.7362811791383219
+EWS var_tau,dews:w64:var_tau,B-Harv.,-10,0.9709375
+EWS var_tau,dews:w64:var_tau,B-Harv.,0,0.9990625000000004
+EWS var_tau,dews:w64:var_tau,B-Harv.,10,0.9740625000000002
+EWS var_tau,dews:w64:var_tau,B-Harv.,20,0.9525
+EWS var_tau,dews:w64:var_tau,B-Harv.,30,0.905
+EWS var_tau,dews:w64:var_tau,B-Harv.,40,0.8962499999999999
+EWS var_tau,dews:w64:var_tau,B-Harv.,60,0.896875
+EWS var_tau,dews:w64:var_tau,B-Harv.,80,0.8581249999999999
+Bury,bury:resample:w128:prob_tip,B-Harv.,-10,0.981875
+Bury,bury:resample:w128:prob_tip,B-Harv.,0,0.999375
+Bury,bury:resample:w128:prob_tip,B-Harv.,10,0.9968749999999998
+Bury,bury:resample:w128:prob_tip,B-Harv.,20,0.995625
+Bury,bury:resample:w128:prob_tip,B-Harv.,30,0.9925
+Bury,bury:resample:w128:prob_tip,B-Harv.,40,0.9868749999999998
+Bury,bury:resample:w128:prob_tip,B-Harv.,60,0.965702479338843
+Bury,bury:resample:w128:prob_tip,B-Harv.,80,0.8625000000000002
+Huang,huang:resample:w64:prob_tip,B-Harv.,-10,0.98
+Huang,huang:resample:w64:prob_tip,B-Harv.,0,0.9493750000000002
+Huang,huang:resample:w64:prob_tip,B-Harv.,10,0.933125
+Huang,huang:resample:w64:prob_tip,B-Harv.,20,0.91625
+Huang,huang:resample:w64:prob_tip,B-Harv.,30,0.901875
+Huang,huang:resample:w64:prob_tip,B-Harv.,40,0.883125
+Huang,huang:resample:w64:prob_tip,B-Harv.,60,0.8324999999999999
+Huang,huang:resample:w64:prob_tip,B-Harv.,80,0.77375
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-Harv.,-10,0.771875
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-Harv.,0,0.765
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-Harv.,10,0.761875
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-Harv.,20,0.7531250000000002
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-Harv.,30,0.7312499999999998
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-Harv.,40,0.7356250000000001
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-Harv.,60,0.7332644628099173
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-Harv.,80,0.6909722222222222
+TipPFN,tippfn:fc:1-median,B-RM TC,-10,0.964620187304891
+TipPFN,tippfn:fc:1-median,B-RM TC,0,0.9687825182101978
+TipPFN,tippfn:fc:1-median,B-RM TC,10,0.9677419354838708
+TipPFN,tippfn:fc:1-median,B-RM TC,20,0.9687825182101976
+TipPFN,tippfn:fc:1-median,B-RM TC,30,0.9690426638917794
+TipPFN,tippfn:fc:1-median,B-RM TC,40,0.9750260145681582
+TipPFN,tippfn:fc:1-median,B-RM TC,60,0.9632653061224492
+TipPFN,tippfn:fc:1-median,B-RM TC,80,0.9346020761245674
+TabPFN 2.6,tabpfn:fc:1-median,B-RM TC,-10,0.7898929845422116
+TabPFN 2.6,tabpfn:fc:1-median,B-RM TC,0,0.7948870392390012
+TabPFN 2.6,tabpfn:fc:1-median,B-RM TC,10,0.7828775267538644
+TabPFN 2.6,tabpfn:fc:1-median,B-RM TC,20,0.7750297265160524
+TabPFN 2.6,tabpfn:fc:1-median,B-RM TC,30,0.7774078478002379
+TabPFN 2.6,tabpfn:fc:1-median,B-RM TC,40,0.7611177170035671
+TabPFN 2.6,tabpfn:fc:1-median,B-RM TC,60,0.7086801426872771
+TabPFN 2.6,tabpfn:fc:1-median,B-RM TC,80,0.643281807372176
+EWS var_tau,dews:w64:var_tau,B-RM TC,-10,0.5374609781477628
+EWS var_tau,dews:w64:var_tau,B-RM TC,0,0.4990894901144641
+EWS var_tau,dews:w64:var_tau,B-RM TC,10,0.5872788761706556
+EWS var_tau,dews:w64:var_tau,B-RM TC,20,0.6742976066597294
+EWS var_tau,dews:w64:var_tau,B-RM TC,30,0.6702653485952134
+EWS var_tau,dews:w64:var_tau,B-RM TC,40,0.5758324661810612
+EWS var_tau,dews:w64:var_tau,B-RM TC,60,0.5961238293444329
+EWS var_tau,dews:w64:var_tau,B-RM TC,80,0.5219823100936525
+Bury,bury:resample:w128:prob_tip,B-RM TC,-10,0.8307318765175163
+Bury,bury:resample:w128:prob_tip,B-RM TC,0,0.7825182101977107
+Bury,bury:resample:w128:prob_tip,B-RM TC,10,0.7784642733263961
+Bury,bury:resample:w128:prob_tip,B-RM TC,20,0.7578043704474506
+Bury,bury:resample:w128:prob_tip,B-RM TC,30,0.810397155740548
+Bury,bury:resample:w128:prob_tip,B-RM TC,40,0.7832986472424558
+Bury,bury:resample:w128:prob_tip,B-RM TC,60,0.7457959183673469
+Bury,bury:resample:w128:prob_tip,B-RM TC,80,0.8256055363321799
+Huang,huang:resample:w64:prob_tip,B-RM TC,-10,0.6004162330905307
+Huang,huang:resample:w64:prob_tip,B-RM TC,0,0.6402185223725285
+Huang,huang:resample:w64:prob_tip,B-RM TC,10,0.5647762747138397
+Huang,huang:resample:w64:prob_tip,B-RM TC,20,0.6753381893860565
+Huang,huang:resample:w64:prob_tip,B-RM TC,30,0.6584287200832467
+Huang,huang:resample:w64:prob_tip,B-RM TC,40,0.6404786680541104
+Huang,huang:resample:w64:prob_tip,B-RM TC,60,0.4921956295525495
+Huang,huang:resample:w64:prob_tip,B-RM TC,80,0.5954734651404788
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-RM TC,-10,0.6753381893860562
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-RM TC,0,0.6108220603537982
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-RM TC,10,0.5780437044745057
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-RM TC,20,0.5863683662851198
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-RM TC,30,0.6019771071800208
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-RM TC,40,0.5845473465140479
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-RM TC,60,0.5100408163265306
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-RM TC,80,0.5560553633217993
+TipPFN,tippfn:fc:1-median,B-RM Hopf,-10,0.9159289940828405
+TipPFN,tippfn:fc:1-median,B-RM Hopf,0,0.926532544378698
+TipPFN,tippfn:fc:1-median,B-RM Hopf,10,0.9250650887573963
+TipPFN,tippfn:fc:1-median,B-RM Hopf,20,0.920473372781065
+TipPFN,tippfn:fc:1-median,B-RM Hopf,30,0.917585798816568
+TipPFN,tippfn:fc:1-median,B-RM Hopf,40,0.9013017751479288
+TipPFN,tippfn:fc:1-median,B-RM Hopf,60,0.8810912119950022
+TipPFN,tippfn:fc:1-median,B-RM Hopf,80,0.8812869822485206
+TabPFN 2.6,tabpfn:fc:1-median,B-RM Hopf,-10,0.7484567901234567
+TabPFN 2.6,tabpfn:fc:1-median,B-RM Hopf,0,0.7430555555555556
+TabPFN 2.6,tabpfn:fc:1-median,B-RM Hopf,10,0.7461419753086421
+TabPFN 2.6,tabpfn:fc:1-median,B-RM Hopf,20,0.7137345679012345
+TabPFN 2.6,tabpfn:fc:1-median,B-RM Hopf,30,0.7091049382716051
+TabPFN 2.6,tabpfn:fc:1-median,B-RM Hopf,40,0.6967592592592593
+TabPFN 2.6,tabpfn:fc:1-median,B-RM Hopf,60,0.6535493827160492
+TabPFN 2.6,tabpfn:fc:1-median,B-RM Hopf,80,0.6126543209876543
+EWS var_tau,dews:w64:var_tau,B-RM Hopf,-10,0.5588994082840237
+EWS var_tau,dews:w64:var_tau,B-RM Hopf,0,0.5404023668639054
+EWS var_tau,dews:w64:var_tau,B-RM Hopf,10,0.533076923076923
+EWS var_tau,dews:w64:var_tau,B-RM Hopf,20,0.5473846153846155
+EWS var_tau,dews:w64:var_tau,B-RM Hopf,30,0.6146745562130178
+EWS var_tau,dews:w64:var_tau,B-RM Hopf,40,0.6110532544378697
+EWS var_tau,dews:w64:var_tau,B-RM Hopf,60,0.5384733727810651
+EWS var_tau,dews:w64:var_tau,B-RM Hopf,80,0.4982366863905325
+Bury,bury:resample:w128:prob_tip,B-RM Hopf,-10,0.6595996055226826
+Bury,bury:resample:w128:prob_tip,B-RM Hopf,0,0.6428224852071006
+Bury,bury:resample:w128:prob_tip,B-RM Hopf,10,0.6800374753451677
+Bury,bury:resample:w128:prob_tip,B-RM Hopf,20,0.6151005917159764
+Bury,bury:resample:w128:prob_tip,B-RM Hopf,30,0.6424615384615385
+Bury,bury:resample:w128:prob_tip,B-RM Hopf,40,0.576378698224852
+Bury,bury:resample:w128:prob_tip,B-RM Hopf,60,0.6328613077884214
+Bury,bury:resample:w128:prob_tip,B-RM Hopf,80,0.6840236686390533
+Huang,huang:resample:w64:prob_tip,B-RM Hopf,-10,0.466603550295858
+Huang,huang:resample:w64:prob_tip,B-RM Hopf,0,0.4692307692307692
+Huang,huang:resample:w64:prob_tip,B-RM Hopf,10,0.4908757396449704
+Huang,huang:resample:w64:prob_tip,B-RM Hopf,20,0.4111715976331361
+Huang,huang:resample:w64:prob_tip,B-RM Hopf,30,0.5484260355029587
+Huang,huang:resample:w64:prob_tip,B-RM Hopf,40,0.4432426035502958
+Huang,huang:resample:w64:prob_tip,B-RM Hopf,60,0.5374201183431954
+Huang,huang:resample:w64:prob_tip,B-RM Hopf,80,0.4733727810650888
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-RM Hopf,-10,0.485775147928994
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-RM Hopf,0,0.4572781065088757
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-RM Hopf,10,0.4407573964497041
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-RM Hopf,20,0.3999763313609466
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-RM Hopf,30,0.406603550295858
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-RM Hopf,40,0.396378698224852
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-RM Hopf,60,0.4172844648063306
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-RM Hopf,80,0.4735207100591714
+TipPFN,tippfn:fc:1-median,B-SEIRx,-10,0.904315886134068
+TipPFN,tippfn:fc:1-median,B-SEIRx,0,0.9172176308539944
+TipPFN,tippfn:fc:1-median,B-SEIRx,10,0.9203856749311294
+TipPFN,tippfn:fc:1-median,B-SEIRx,20,0.9108356290174472
+TipPFN,tippfn:fc:1-median,B-SEIRx,30,0.9222222222222224
+TipPFN,tippfn:fc:1-median,B-SEIRx,40,0.9408631772268136
+TipPFN,tippfn:fc:1-median,B-SEIRx,60,0.9132231404958676
+TipPFN,tippfn:fc:1-median,B-SEIRx,80,0.825
+TabPFN 2.6,tabpfn:fc:1-median,B-SEIRx,-10,0.7650887573964497
+TabPFN 2.6,tabpfn:fc:1-median,B-SEIRx,0,0.7710059171597632
+TabPFN 2.6,tabpfn:fc:1-median,B-SEIRx,10,0.7591715976331361
+TabPFN 2.6,tabpfn:fc:1-median,B-SEIRx,20,0.7142011834319527
+TabPFN 2.6,tabpfn:fc:1-median,B-SEIRx,30,0.697041420118343
+TabPFN 2.6,tabpfn:fc:1-median,B-SEIRx,40,0.6982248520710058
+TabPFN 2.6,tabpfn:fc:1-median,B-SEIRx,60,0.6071005917159763
+TabPFN 2.6,tabpfn:fc:1-median,B-SEIRx,80,0.6366863905325443
+EWS var_tau,dews:w64:var_tau,B-SEIRx,-10,0.5244260789715336
+EWS var_tau,dews:w64:var_tau,B-SEIRx,0,0.5426997245179064
+EWS var_tau,dews:w64:var_tau,B-SEIRx,10,0.5271349862258954
+EWS var_tau,dews:w64:var_tau,B-SEIRx,20,0.5313590449954086
+EWS var_tau,dews:w64:var_tau,B-SEIRx,30,0.5437098255280073
+EWS var_tau,dews:w64:var_tau,B-SEIRx,40,0.4501377410468319
+EWS var_tau,dews:w64:var_tau,B-SEIRx,60,0.4852617079889807
+EWS var_tau,dews:w64:var_tau,B-SEIRx,80,0.452754820936639
+Bury,bury:resample:w128:prob_tip,B-SEIRx,-10,0.4135904499540863
+Bury,bury:resample:w128:prob_tip,B-SEIRx,0,0.5117998163452708
+Bury,bury:resample:w128:prob_tip,B-SEIRx,10,0.4974288337924701
+Bury,bury:resample:w128:prob_tip,B-SEIRx,20,0.4412304866850321
+Bury,bury:resample:w128:prob_tip,B-SEIRx,30,0.4765840220385675
+Bury,bury:resample:w128:prob_tip,B-SEIRx,40,0.4137281910009183
+Bury,bury:resample:w128:prob_tip,B-SEIRx,60,0.5
+Bury,bury:resample:w128:prob_tip,B-SEIRx,80,0.478
+Huang,huang:resample:w64:prob_tip,B-SEIRx,-10,0.5563360881542699
+Huang,huang:resample:w64:prob_tip,B-SEIRx,0,0.4945821854912764
+Huang,huang:resample:w64:prob_tip,B-SEIRx,10,0.5606978879706151
+Huang,huang:resample:w64:prob_tip,B-SEIRx,20,0.338337924701561
+Huang,huang:resample:w64:prob_tip,B-SEIRx,30,0.6405876951331496
+Huang,huang:resample:w64:prob_tip,B-SEIRx,40,0.5455463728191001
+Huang,huang:resample:w64:prob_tip,B-SEIRx,60,0.4462350780532598
+Huang,huang:resample:w64:prob_tip,B-SEIRx,80,0.5132231404958678
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-SEIRx,-10,0.3382001836547291
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-SEIRx,0,0.3107438016528925
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-SEIRx,10,0.3654729109274564
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-SEIRx,20,0.3837465564738292
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-SEIRx,30,0.3390266299357208
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-SEIRx,40,0.2914600550964187
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-SEIRx,60,0.4512396694214876
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-SEIRx,80,0.458
+TipPFN,tippfn:fc:1-median,B-AMOC,-10,0.9756515775034292
+TipPFN,tippfn:fc:1-median,B-AMOC,0,0.9571330589849107
+TipPFN,tippfn:fc:1-median,B-AMOC,10,0.954732510288066
+TipPFN,tippfn:fc:1-median,B-AMOC,20,0.9513031550068588
+TipPFN,tippfn:fc:1-median,B-AMOC,30,0.959705075445816
+TipPFN,tippfn:fc:1-median,B-AMOC,40,0.9478737997256518
+TipPFN,tippfn:fc:1-median,B-AMOC,60,0.9198961937716262
+TipPFN,tippfn:fc:1-median,B-AMOC,80,0.9075614366729676
+TabPFN 2.6,tabpfn:fc:1-median,B-AMOC,-10,0.92603550295858
+TabPFN 2.6,tabpfn:fc:1-median,B-AMOC,0,0.9230769230769232
+TabPFN 2.6,tabpfn:fc:1-median,B-AMOC,10,0.8905325443786983
+TabPFN 2.6,tabpfn:fc:1-median,B-AMOC,20,0.8801775147928994
+TabPFN 2.6,tabpfn:fc:1-median,B-AMOC,30,0.8520710059171599
+TabPFN 2.6,tabpfn:fc:1-median,B-AMOC,40,0.8298816568047338
+TabPFN 2.6,tabpfn:fc:1-median,B-AMOC,60,0.7928994082840237
+TabPFN 2.6,tabpfn:fc:1-median,B-AMOC,80,0.7071005917159763
+EWS var_tau,dews:w64:var_tau,B-AMOC,-10,0.9629629629629632
+EWS var_tau,dews:w64:var_tau,B-AMOC,0,0.9907407407407408
+EWS var_tau,dews:w64:var_tau,B-AMOC,10,1.0
+EWS var_tau,dews:w64:var_tau,B-AMOC,20,0.9897119341563784
+EWS var_tau,dews:w64:var_tau,B-AMOC,30,0.955761316872428
+EWS var_tau,dews:w64:var_tau,B-AMOC,40,0.8938614540466393
+EWS var_tau,dews:w64:var_tau,B-AMOC,60,0.8655692729766805
+EWS var_tau,dews:w64:var_tau,B-AMOC,80,0.843792866941015
+Bury,bury:resample:w128:prob_tip,B-AMOC,-10,0.9948559670781894
+Bury,bury:resample:w128:prob_tip,B-AMOC,0,0.9982853223593964
+Bury,bury:resample:w128:prob_tip,B-AMOC,10,0.9982853223593964
+Bury,bury:resample:w128:prob_tip,B-AMOC,20,0.997256515775034
+Bury,bury:resample:w128:prob_tip,B-AMOC,30,0.9893689986282578
+Bury,bury:resample:w128:prob_tip,B-AMOC,40,0.9681069958847738
+Bury,bury:resample:w128:prob_tip,B-AMOC,60,0.8692041522491349
+Bury,bury:resample:w128:prob_tip,B-AMOC,80,0.865406427221172
+Huang,huang:resample:w64:prob_tip,B-AMOC,-10,0.0137174211248285
+Huang,huang:resample:w64:prob_tip,B-AMOC,0,0.20679012345679
+Huang,huang:resample:w64:prob_tip,B-AMOC,10,0.3882030178326475
+Huang,huang:resample:w64:prob_tip,B-AMOC,20,0.5113168724279834
+Huang,huang:resample:w64:prob_tip,B-AMOC,30,0.5562414266117969
+Huang,huang:resample:w64:prob_tip,B-AMOC,40,0.5672153635116598
+Huang,huang:resample:w64:prob_tip,B-AMOC,60,0.5449245541838135
+Huang,huang:resample:w64:prob_tip,B-AMOC,80,0.4849108367626885
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-AMOC,-10,0.7407407407407408
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-AMOC,0,0.7407407407407408
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-AMOC,10,0.7407407407407408
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-AMOC,20,0.7400548696844993
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-AMOC,30,0.7263374485596709
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-AMOC,40,0.6978737997256516
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-AMOC,60,0.610553633217993
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,B-AMOC,80,0.5604914933837429
+TipPFN,tippfn:fc:1-median,R-Bautin,-10,0.8235996326905418
+TipPFN,tippfn:fc:1-median,R-Bautin,0,0.7644628099173555
+TipPFN,tippfn:fc:1-median,R-Bautin,10,0.7445133149678604
+TipPFN,tippfn:fc:1-median,R-Bautin,20,0.7367539026629937
+TipPFN,tippfn:fc:1-median,R-Bautin,30,0.7084940312213039
+TipPFN,tippfn:fc:1-median,R-Bautin,40,0.6737947658402205
+TipPFN,tippfn:fc:1-median,R-Bautin,60,0.6585798816568048
+TipPFN,tippfn:fc:1-median,R-Bautin,80,0.6748888888888889
+TabPFN 2.6,tabpfn:fc:1-median,R-Bautin,-10,0.5195763330898465
+TabPFN 2.6,tabpfn:fc:1-median,R-Bautin,0,0.5234477720964207
+TabPFN 2.6,tabpfn:fc:1-median,R-Bautin,10,0.5074506939371803
+TabPFN 2.6,tabpfn:fc:1-median,R-Bautin,20,0.4972972972972974
+TabPFN 2.6,tabpfn:fc:1-median,R-Bautin,30,0.4886048210372534
+TabPFN 2.6,tabpfn:fc:1-median,R-Bautin,40,0.4818115412710007
+TabPFN 2.6,tabpfn:fc:1-median,R-Bautin,60,0.4737034331628926
+TabPFN 2.6,tabpfn:fc:1-median,R-Bautin,80,0.4825420014609203
+EWS var_tau,dews:w64:var_tau,R-Bautin,-10,0.9475091827364556
+EWS var_tau,dews:w64:var_tau,R-Bautin,0,0.8787419651056014
+EWS var_tau,dews:w64:var_tau,R-Bautin,10,0.626985766758494
+EWS var_tau,dews:w64:var_tau,R-Bautin,20,0.4702479338842973
+EWS var_tau,dews:w64:var_tau,R-Bautin,30,0.3683080808080808
+EWS var_tau,dews:w64:var_tau,R-Bautin,40,0.3720730027548209
+EWS var_tau,dews:w64:var_tau,R-Bautin,60,0.3935720844811753
+EWS var_tau,dews:w64:var_tau,R-Bautin,80,0.4767791551882461
+Bury,bury:resample:w128:prob_tip,R-Bautin,-10,0.9834940312213036
+Bury,bury:resample:w128:prob_tip,R-Bautin,0,0.9563705234159782
+Bury,bury:resample:w128:prob_tip,R-Bautin,10,0.7016012396694215
+Bury,bury:resample:w128:prob_tip,R-Bautin,20,0.2794536271808999
+Bury,bury:resample:w128:prob_tip,R-Bautin,30,0.1589531680440771
+Bury,bury:resample:w128:prob_tip,R-Bautin,40,0.1723140495867768
+Bury,bury:resample:w128:prob_tip,R-Bautin,60,0.1863247863247863
+Bury,bury:resample:w128:prob_tip,R-Bautin,80,0.3488888888888888
+Huang,huang:resample:w64:prob_tip,R-Bautin,-10,0.5236340679522498
+Huang,huang:resample:w64:prob_tip,R-Bautin,0,0.7960514233241506
+Huang,huang:resample:w64:prob_tip,R-Bautin,10,0.8848484848484851
+Huang,huang:resample:w64:prob_tip,R-Bautin,20,0.6677685950413222
+Huang,huang:resample:w64:prob_tip,R-Bautin,30,0.5211891643709825
+Huang,huang:resample:w64:prob_tip,R-Bautin,40,0.4310835629017447
+Huang,huang:resample:w64:prob_tip,R-Bautin,60,0.288475665748393
+Huang,huang:resample:w64:prob_tip,R-Bautin,80,0.4325298438934803
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,R-Bautin,-10,0.411386593204775
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,R-Bautin,0,0.3109044995408631
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,R-Bautin,10,0.2516299357208448
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,R-Bautin,20,0.1376951331496786
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,R-Bautin,30,0.1416666666666667
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,R-Bautin,40,0.1451331496786042
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,R-Bautin,60,0.1823142669296515
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,R-Bautin,80,0.2191111111111111
+TipPFN,tippfn:fc:1-median,R-SN,-10,0.9832598193656794
+TipPFN,tippfn:fc:1-median,R-SN,0,0.9682419659735348
+TipPFN,tippfn:fc:1-median,R-SN,10,0.9164251207729468
+TipPFN,tippfn:fc:1-median,R-SN,20,0.88624238605335
+TipPFN,tippfn:fc:1-median,R-SN,30,0.862738920394875
+TipPFN,tippfn:fc:1-median,R-SN,40,0.8544633480361268
+TipPFN,tippfn:fc:1-median,R-SN,60,0.9201323251417768
+TipPFN,tippfn:fc:1-median,R-SN,80,0.9097222222222224
+TabPFN 2.6,tabpfn:fc:1-median,R-SN,-10,0.6394693877551021
+TabPFN 2.6,tabpfn:fc:1-median,R-SN,0,0.6406122448979592
+TabPFN 2.6,tabpfn:fc:1-median,R-SN,10,0.581673469387755
+TabPFN 2.6,tabpfn:fc:1-median,R-SN,20,0.5555510204081633
+TabPFN 2.6,tabpfn:fc:1-median,R-SN,30,0.5535102040816327
+TabPFN 2.6,tabpfn:fc:1-median,R-SN,40,0.5882857142857143
+TabPFN 2.6,tabpfn:fc:1-median,R-SN,60,0.5864081632653062
+TabPFN 2.6,tabpfn:fc:1-median,R-SN,80,0.5515510204081633
+EWS var_tau,dews:w64:var_tau,R-SN,-10,0.8486137366099559
+EWS var_tau,dews:w64:var_tau,R-SN,0,0.6572778827977317
+EWS var_tau,dews:w64:var_tau,R-SN,10,0.4315164881327453
+EWS var_tau,dews:w64:var_tau,R-SN,20,0.3956836798991808
+EWS var_tau,dews:w64:var_tau,R-SN,30,0.4126339004410838
+EWS var_tau,dews:w64:var_tau,R-SN,40,0.4107645452636001
+EWS var_tau,dews:w64:var_tau,R-SN,60,0.4386998529720645
+EWS var_tau,dews:w64:var_tau,R-SN,80,0.5506406217181264
+Bury,bury:resample:w128:prob_tip,R-SN,-10,0.930672827837289
+Bury,bury:resample:w128:prob_tip,R-SN,0,0.8454281313449555
+Bury,bury:resample:w128:prob_tip,R-SN,10,0.3639781558496114
+Bury,bury:resample:w128:prob_tip,R-SN,20,0.3135055660575508
+Bury,bury:resample:w128:prob_tip,R-SN,30,0.3093467758874185
+Bury,bury:resample:w128:prob_tip,R-SN,40,0.3256458727158161
+Bury,bury:resample:w128:prob_tip,R-SN,60,0.3909735349716447
+Bury,bury:resample:w128:prob_tip,R-SN,80,0.4223958333333334
+Huang,huang:resample:w64:prob_tip,R-SN,-10,0.3528985507246377
+Huang,huang:resample:w64:prob_tip,R-SN,0,0.1513127494223902
+Huang,huang:resample:w64:prob_tip,R-SN,10,0.2816425120772947
+Huang,huang:resample:w64:prob_tip,R-SN,20,0.3236925015752994
+Huang,huang:resample:w64:prob_tip,R-SN,30,0.2871035496744381
+Huang,huang:resample:w64:prob_tip,R-SN,40,0.3030245746691871
+Huang,huang:resample:w64:prob_tip,R-SN,60,0.2581390464188196
+Huang,huang:resample:w64:prob_tip,R-SN,80,0.1867044738500315
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,R-SN,-10,0.3984036967023734
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,R-SN,0,0.3683889939088426
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,R-SN,10,0.065490443184205
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,R-SN,20,0.0351816845200588
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,R-SN,30,0.0415248897290485
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,R-SN,40,0.0469229153539172
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,R-SN,60,0.116446124763705
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,R-SN,80,0.1774305555555556
+TipPFN,tippfn:fc:1-median,R-Compost,-10,0.7069873689868313
+TipPFN,tippfn:fc:1-median,R-Compost,0,0.7164471916151572
+TipPFN,tippfn:fc:1-median,R-Compost,10,0.7124563289438324
+TipPFN,tippfn:fc:1-median,R-Compost,20,0.7259070142434829
+TipPFN,tippfn:fc:1-median,R-Compost,30,0.7020962106960495
+TipPFN,tippfn:fc:1-median,R-Compost,40,0.6539639881752217
+TipPFN,tippfn:fc:1-median,R-Compost,60,0.6164772727272727
+TipPFN,tippfn:fc:1-median,R-Compost,80,0.5807499999999999
+TabPFN 2.6,tabpfn:fc:1-median,R-Compost,-10,0.5119667013527576
+TabPFN 2.6,tabpfn:fc:1-median,R-Compost,0,0.5060353798126952
+TabPFN 2.6,tabpfn:fc:1-median,R-Compost,10,0.5012486992715921
+TabPFN 2.6,tabpfn:fc:1-median,R-Compost,20,0.4993756503642039
+TabPFN 2.6,tabpfn:fc:1-median,R-Compost,30,0.4972944849115505
+TabPFN 2.6,tabpfn:fc:1-median,R-Compost,40,0.4803329864724245
+TabPFN 2.6,tabpfn:fc:1-median,R-Compost,60,0.4956295525494276
+TabPFN 2.6,tabpfn:fc:1-median,R-Compost,80,0.4858480749219563
+EWS var_tau,dews:w64:var_tau,R-Compost,-10,0.1082936979785969
+EWS var_tau,dews:w64:var_tau,R-Compost,0,0.1585277777777777
+EWS var_tau,dews:w64:var_tau,R-Compost,10,0.232706261757592
+EWS var_tau,dews:w64:var_tau,R-Compost,20,0.3716070948669713
+EWS var_tau,dews:w64:var_tau,R-Compost,30,0.5190405804891158
+EWS var_tau,dews:w64:var_tau,R-Compost,40,0.6588013974737973
+EWS var_tau,dews:w64:var_tau,R-Compost,60,0.6365090029561945
+EWS var_tau,dews:w64:var_tau,R-Compost,80,0.4696586938994895
+Bury,bury:resample:w128:prob_tip,R-Compost,-10,0.841245632894383
+Bury,bury:resample:w128:prob_tip,R-Compost,0,0.8209083579682881
+Bury,bury:resample:w128:prob_tip,R-Compost,10,0.7645883723013527
+Bury,bury:resample:w128:prob_tip,R-Compost,20,0.8271947505150945
+Bury,bury:resample:w128:prob_tip,R-Compost,30,0.819201827465735
+Bury,bury:resample:w128:prob_tip,R-Compost,40,0.7609200035832662
+Bury,bury:resample:w128:prob_tip,R-Compost,60,0.7461260330578513
+Bury,bury:resample:w128:prob_tip,R-Compost,80,0.4418333333333333
+Huang,huang:resample:w64:prob_tip,R-Compost,-10,1.0
+Huang,huang:resample:w64:prob_tip,R-Compost,0,0.983606557377049
+Huang,huang:resample:w64:prob_tip,R-Compost,10,0.983606557377049
+Huang,huang:resample:w64:prob_tip,R-Compost,20,0.8098360655737705
+Huang,huang:resample:w64:prob_tip,R-Compost,30,0.6309056705186777
+Huang,huang:resample:w64:prob_tip,R-Compost,40,0.6776672937382425
+Huang,huang:resample:w64:prob_tip,R-Compost,60,0.4880945982262831
+Huang,huang:resample:w64:prob_tip,R-Compost,80,0.4781510346681001
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,R-Compost,-10,0.5081967213114754
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,R-Compost,0,0.5079279763504434
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,R-Compost,10,0.5081967213114754
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,R-Compost,20,0.5081967213114754
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,R-Compost,30,0.5081967213114754
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,R-Compost,40,0.5081967213114754
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,R-Compost,60,0.5072314049586776
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,R-Compost,80,0.4952500000000001
+TipPFN,tippfn:fc:1-median,R-AMOC,-10,0.9559948979591836
+TipPFN,tippfn:fc:1-median,R-AMOC,0,0.9362244897959184
+TipPFN,tippfn:fc:1-median,R-AMOC,10,0.9212372448979592
+TipPFN,tippfn:fc:1-median,R-AMOC,20,0.904655612244898
+TipPFN,tippfn:fc:1-median,R-AMOC,30,0.9056122448979592
+TipPFN,tippfn:fc:1-median,R-AMOC,40,0.9158163265306122
+TipPFN,tippfn:fc:1-median,R-AMOC,60,0.9211428571428572
+TipPFN,tippfn:fc:1-median,R-AMOC,80,0.9124260355029584
+TabPFN 2.6,tabpfn:fc:1-median,R-AMOC,-10,0.7603305785123967
+TabPFN 2.6,tabpfn:fc:1-median,R-AMOC,0,0.7975206611570248
+TabPFN 2.6,tabpfn:fc:1-median,R-AMOC,10,0.7148760330578512
+TabPFN 2.6,tabpfn:fc:1-median,R-AMOC,20,0.6549586776859505
+TabPFN 2.6,tabpfn:fc:1-median,R-AMOC,30,0.6590909090909091
+TabPFN 2.6,tabpfn:fc:1-median,R-AMOC,40,0.5929752066115703
+TabPFN 2.6,tabpfn:fc:1-median,R-AMOC,60,0.6611570247933883
+TabPFN 2.6,tabpfn:fc:1-median,R-AMOC,80,0.640495867768595
+EWS var_tau,dews:w64:var_tau,R-AMOC,-10,0.7831632653061223
+EWS var_tau,dews:w64:var_tau,R-AMOC,0,0.5604272959183675
+EWS var_tau,dews:w64:var_tau,R-AMOC,10,0.4188456632653061
+EWS var_tau,dews:w64:var_tau,R-AMOC,20,0.2071109693877551
+EWS var_tau,dews:w64:var_tau,R-AMOC,30,0.1337691326530612
+EWS var_tau,dews:w64:var_tau,R-AMOC,40,0.1055484693877551
+EWS var_tau,dews:w64:var_tau,R-AMOC,60,0.243781887755102
+EWS var_tau,dews:w64:var_tau,R-AMOC,80,0.5137117346938777
+Bury,bury:resample:w128:prob_tip,R-AMOC,-10,0.169031675170068
+Bury,bury:resample:w128:prob_tip,R-AMOC,0,0.1529017857142857
+Bury,bury:resample:w128:prob_tip,R-AMOC,10,0.4309895833333332
+Bury,bury:resample:w128:prob_tip,R-AMOC,20,0.0082908163265306
+Bury,bury:resample:w128:prob_tip,R-AMOC,30,0.0019132653061224
+Bury,bury:resample:w128:prob_tip,R-AMOC,40,0.0
+Bury,bury:resample:w128:prob_tip,R-AMOC,60,0.0183673469387755
+Bury,bury:resample:w128:prob_tip,R-AMOC,80,0.1550295857988165
+Huang,huang:resample:w64:prob_tip,R-AMOC,-10,0.0
+Huang,huang:resample:w64:prob_tip,R-AMOC,0,0.1288265306122449
+Huang,huang:resample:w64:prob_tip,R-AMOC,10,0.4228316326530612
+Huang,huang:resample:w64:prob_tip,R-AMOC,20,0.7107780612244898
+Huang,huang:resample:w64:prob_tip,R-AMOC,30,0.8518813775510207
+Huang,huang:resample:w64:prob_tip,R-AMOC,40,0.8290816326530613
+Huang,huang:resample:w64:prob_tip,R-AMOC,60,0.7461734693877552
+Huang,huang:resample:w64:prob_tip,R-AMOC,80,0.7128507653061223
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,R-AMOC,-10,0.5491071428571427
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,R-AMOC,0,0.5535714285714286
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,R-AMOC,10,0.5235969387755102
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,R-AMOC,20,0.0025510204081632
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,R-AMOC,30,0.0
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,R-AMOC,40,0.0
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,R-AMOC,60,0.0230204081632653
+Zhuge,zhuge:rdtc:resample:w128:signed_tip_margin,R-AMOC,80,0.1254437869822485
+TipPFN,tippfn:fc:1-median,SWEC-iEEG,-10,0.5989616362795613
+TipPFN,tippfn:fc:1-median,SWEC-iEEG,0,0.4990285209406792
+TipPFN,tippfn:fc:1-median,SWEC-iEEG,10,0.4881882514202669
+TipPFN,tippfn:fc:1-median,SWEC-iEEG,20,0.4897992634429912
+TipPFN,tippfn:fc:1-median,SWEC-iEEG,30,0.4970430373893513
+TipPFN,tippfn:fc:1-median,SWEC-iEEG,40,0.49502824019024966
+TipPFN,tippfn:fc:1-median,SWEC-iEEG,60,0.5310885685031048
+TipPFN,tippfn:fc:1-median,SWEC-iEEG,80,0.5345537719645924
+TabPFN 2.6,tabpfn:fc:1-median,SWEC-iEEG,-10,0.5042356156691769
+TabPFN 2.6,tabpfn:fc:1-median,SWEC-iEEG,0,0.5016324811732065
+TabPFN 2.6,tabpfn:fc:1-median,SWEC-iEEG,10,0.5149057834588453
+TabPFN 2.6,tabpfn:fc:1-median,SWEC-iEEG,20,0.5121544292508918
+TabPFN 2.6,tabpfn:fc:1-median,SWEC-iEEG,30,0.5029833861804731
+TabPFN 2.6,tabpfn:fc:1-median,SWEC-iEEG,40,0.5038000396353548
+TabPFN 2.6,tabpfn:fc:1-median,SWEC-iEEG,60,0.5040960661910423
+TabPFN 2.6,tabpfn:fc:1-median,SWEC-iEEG,80,0.49767596446029866
+EWS var_tau,dews:w64:var_tau,SWEC-iEEG,-10,0.598511196987713
+EWS var_tau,dews:w64:var_tau,SWEC-iEEG,0,0.5203127064341393
+EWS var_tau,dews:w64:var_tau,SWEC-iEEG,10,0.49845091821905135
+EWS var_tau,dews:w64:var_tau,SWEC-iEEG,20,0.4780556381292113
+EWS var_tau,dews:w64:var_tau,SWEC-iEEG,30,0.501630416831814
+EWS var_tau,dews:w64:var_tau,SWEC-iEEG,40,0.519999752279033
+EWS var_tau,dews:w64:var_tau,SWEC-iEEG,60,0.5396968721099221
+EWS var_tau,dews:w64:var_tau,SWEC-iEEG,80,0.4683689225789404
+Bury,bury:resample:w128:prob_tip,SWEC-iEEG,-10,0.6693321442726913
+Bury,bury:resample:w128:prob_tip,SWEC-iEEG,0,0.5178441669969612
+Bury,bury:resample:w128:prob_tip,SWEC-iEEG,10,0.4994368476681199
+Bury,bury:resample:w128:prob_tip,SWEC-iEEG,20,0.5104331813978068
+Bury,bury:resample:w128:prob_tip,SWEC-iEEG,30,0.4955666204254194
+Bury,bury:resample:w128:prob_tip,SWEC-iEEG,40,0.4872019091029198
+Bury,bury:resample:w128:prob_tip,SWEC-iEEG,60,0.5510784119434536
+Bury,bury:resample:w128:prob_tip,SWEC-iEEG,80,0.6098832408508389
+Huang,huang:resample:w64:prob_tip,SWEC-iEEG,-10,0.4545543499801823
+Huang,huang:resample:w64:prob_tip,SWEC-iEEG,0,0.4989826925617651
+Huang,huang:resample:w64:prob_tip,SWEC-iEEG,10,0.5026530915576695
+Huang,huang:resample:w64:prob_tip,SWEC-iEEG,20,0.4616115074646585
+Huang,huang:resample:w64:prob_tip,SWEC-iEEG,30,0.4598815893777249
+Huang,huang:resample:w64:prob_tip,SWEC-iEEG,40,0.4778801691108469
+Huang,huang:resample:w64:prob_tip,SWEC-iEEG,60,0.4825786101202272
+Huang,huang:resample:w64:prob_tip,SWEC-iEEG,80,0.4815043268595587
+TipPFN,tippfn:fc:1-median,TAC,-10,0.6898805555555556
+TipPFN,tippfn:fc:1-median,TAC,0,0.60404375
+TipPFN,tippfn:fc:1-median,TAC,10,0.5389684027777778
+TipPFN,tippfn:fc:1-median,TAC,20,0.5017524305555555
+TipPFN,tippfn:fc:1-median,TAC,30,0.4975295138888889
+TipPFN,tippfn:fc:1-median,TAC,40,0.5058527777777779
+TipPFN,tippfn:fc:1-median,TAC,60,0.5358930555555556
+TipPFN,tippfn:fc:1-median,TAC,80,0.49319548611111114
+TabPFN 2.6,tabpfn:fc:1-median,TAC,-10,0.48373645833333334
+TabPFN 2.6,tabpfn:fc:1-median,TAC,0,0.47630972222222223
+TabPFN 2.6,tabpfn:fc:1-median,TAC,10,0.48377430555555556
+TabPFN 2.6,tabpfn:fc:1-median,TAC,20,0.4784982638888889
+TabPFN 2.6,tabpfn:fc:1-median,TAC,30,0.4783315972222223
+TabPFN 2.6,tabpfn:fc:1-median,TAC,40,0.47583125
+TabPFN 2.6,tabpfn:fc:1-median,TAC,60,0.4721409722222222
+TabPFN 2.6,tabpfn:fc:1-median,TAC,80,0.47363368055555555
+EWS var_tau,dews:w64:var_tau,TAC,-10,0.726625
+EWS var_tau,dews:w64:var_tau,TAC,0,0.6672656250000001
+EWS var_tau,dews:w64:var_tau,TAC,10,0.58253125
+EWS var_tau,dews:w64:var_tau,TAC,20,0.5923437500000002
+EWS var_tau,dews:w64:var_tau,TAC,30,0.5873125000000001
+EWS var_tau,dews:w64:var_tau,TAC,40,0.5465625000000001
+EWS var_tau,dews:w64:var_tau,TAC,60,0.5028125
+EWS var_tau,dews:w64:var_tau,TAC,80,0.4785312499999999
+Bury,bury:resample:w128:prob_tip,TAC,-10,0.7586810185185184
+Bury,bury:resample:w128:prob_tip,TAC,0,0.7181141203703704
+Bury,bury:resample:w128:prob_tip,TAC,10,0.5482210648148148
+Bury,bury:resample:w128:prob_tip,TAC,20,0.4452643518518518
+Bury,bury:resample:w128:prob_tip,TAC,30,0.4056759259259259
+Bury,bury:resample:w128:prob_tip,TAC,40,0.4393752314814814
+Bury,bury:resample:w128:prob_tip,TAC,60,0.4214648148148148
+Bury,bury:resample:w128:prob_tip,TAC,80,0.4946657407407406
+Huang,huang:resample:w64:prob_tip,TAC,-10,0.4903437499999999
+Huang,huang:resample:w64:prob_tip,TAC,0,0.4987500000000001
+Huang,huang:resample:w64:prob_tip,TAC,10,0.5469687499999999
+Huang,huang:resample:w64:prob_tip,TAC,20,0.5473437499999999
+Huang,huang:resample:w64:prob_tip,TAC,30,0.55009375
+Huang,huang:resample:w64:prob_tip,TAC,40,0.511953125
+Huang,huang:resample:w64:prob_tip,TAC,60,0.5475000000000001
+Huang,huang:resample:w64:prob_tip,TAC,80,0.5448124999999999

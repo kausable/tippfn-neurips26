@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "TipPFN"
+version: "1.0.0"
+license: Apache-2.0
+repository-code: "https://github.com/kausable/tippfn-neurips26"
+authors: &authors
+  - given-names: Yunus
+    family-names: Sevinchan
+    affiliation: kausable
+  - given-names: Juan
+    family-names: Nathaniel
+    affiliation: Columbia University
+  - given-names: Kai
+    family-names: Ueltzhöffer
+    affiliation: kausable
+  - given-names: Carla
+    family-names: Roesch
+    affiliation: University of Edinburgh
+  - given-names: Vaios
+    family-names: Laschos
+    affiliation: kausable
+  - given-names: Tobias
+    family-names: Weber
+    affiliation: kausable
+  - given-names: Hang
+    family-names: Fan
+    affiliation: Columbia University
+  - given-names: Gregor
+    family-names: Ramien
+    affiliation: kausable
+  - given-names: Johannes
+    family-names: Haux
+    affiliation: kausable
+  - given-names: Pierre
+    family-names: Gentine
+    affiliation: Columbia University
+  - given-names: Benjamin
+    family-names: Herdeanu
+    affiliation: kausable
+preferred-citation:
+  type: conference-paper
+  title: "In-context learning to predict critical transitions in dynamical systems"
+  authors: *authors
+  collection-title: "Advances in Neural Information Processing Systems"
+  conference:
+    name: "The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026)"
+  year: 2026
+  url: "https://arxiv.org/abs/2605.12308"
+  identifiers:
+    - type: other
+      value: "arXiv:2605.12308"
+      description: "arXiv preprint"

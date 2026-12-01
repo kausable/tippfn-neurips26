@@ -1,0 +1,30 @@
+# Evaluation grids of the paper's Figure 4 runs, used by scripts/evaluate.py
+# (`--config configs/eval_figures.yaml`). Same schema as configs/eval_table1.yaml.
+# `tabpfn_keep_fraction`: TabPFN scores only this fraction of each shard's
+# items, drawn as in the paper's synthetic runs (scripts/evaluate.py kept_items).
+
+# Figure 4a: the full window x features x context grid on v3-systems-bif, the
+# set the published heatmap was computed from. Contains the Table 1 settings
+# (window 128, 16 features) of this set.
+v3-systems-bif-sweep:
+  protocol: synthetic
+  samples: 128
+  axes:
+    window_size: [64, 96, 128]
+    features: [0, 1, 8, 16]
+    context: [0, 1, 2]
+  shards: 4
+  repeats: 10
+  tabpfn_keep_fraction: 0.5
+
+# Figure 4b: Daphnia context sweep at window 16, with real or simulated
+# (`synthetic`) context episodes for the real query episodes.
+daphnia-ctxsweep:
+  protocol: daphnia
+  axes:
+    context_source_kind: [real, synthetic]
+    context: [0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 14, 16, 18, 20]
+    seed: [42, 43, 44]
+    window_size: [16]
+  shards: 1
+  repeats: 10

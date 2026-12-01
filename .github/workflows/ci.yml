@@ -1,0 +1,34 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4.4.0
+      - uses: astral-sh/setup-uv@d0cc045d04ccac9d8b7881df0226f9e82c39688e  # v6.8.0
+        with:
+          enable-cache: true
+          python-version: "3.12"
+      - name: Install with CPU-only PyTorch
+        run: |
+          uv venv
+          uv pip install torch --index-url https://download.pytorch.org/whl/cpu
+          uv pip install -e ".[swec,figures]" --group dev
+      - run: uv run --no-sync ruff check .
+      - run: uv run --no-sync black --check .
+      - run: uv run --no-sync pytest
+      - name: Install the built wheel in a clean environment
+        run: |
+          uv build --wheel --out-dir dist
+          uv venv /tmp/wheel-env
+          uv pip install --python /tmp/wheel-env torch --index-url https://download.pytorch.org/whl/cpu
+          uv pip install --python /tmp/wheel-env dist/*.whl
+          cd /tmp && /tmp/wheel-env/bin/python -c "from tippfn import from_pretrained; from tippfn.inference import predict"

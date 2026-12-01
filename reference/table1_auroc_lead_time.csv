@@ -1,0 +1,809 @@
+group,row,column,delta,auroc
+Real-world & Sim-to-Real,DaphExt,Bury / best,6,0.45573458333333333
+Real-world & Sim-to-Real,DaphExt,Bury / best,1,0.4569141666666667
+Real-world & Sim-to-Real,DaphExt,Bury / best,2,0.4529125
+Real-world & Sim-to-Real,DaphExt,Bury / best,4,0.4932375
+Real-world & Sim-to-Real,DaphExt,Bury / best,8,0.5580016666666667
+Real-world & Sim-to-Real,DaphExt,DEWS / best,8,0.5803537500000001
+Real-world & Sim-to-Real,DaphExt,DEWS / best,2,0.49390874999999995
+Real-world & Sim-to-Real,DaphExt,DEWS / best,4,0.57419
+Real-world & Sim-to-Real,DaphExt,DEWS / best,6,0.58450875
+Real-world & Sim-to-Real,DaphExt,DEWS / best,1,0.46912875000000004
+Real-world & Sim-to-Real,DaphExt,Huang / best,1,0.26992249999999995
+Real-world & Sim-to-Real,DaphExt,Huang / best,2,0.31207250000000003
+Real-world & Sim-to-Real,DaphExt,Huang / best,4,0.52139
+Real-world & Sim-to-Real,DaphExt,Huang / best,6,0.536035
+Real-world & Sim-to-Real,DaphExt,Huang / best,8,0.37945875
+Real-world & Sim-to-Real,DaphExt,TabPFN / 1c,1,0.5205075
+Real-world & Sim-to-Real,DaphExt,TabPFN / 1c,2,0.5141224999999998
+Real-world & Sim-to-Real,DaphExt,TabPFN / 1c,4,0.5116425
+Real-world & Sim-to-Real,DaphExt,TabPFN / 1c,6,0.5092450000000001
+Real-world & Sim-to-Real,DaphExt,TabPFN / 1c,8,0.50038
+Real-world & Sim-to-Real,DaphExt,TabPFN / 2c,1,0.6626099999999999
+Real-world & Sim-to-Real,DaphExt,TabPFN / 2c,2,0.6630125
+Real-world & Sim-to-Real,DaphExt,TabPFN / 2c,4,0.6543375
+Real-world & Sim-to-Real,DaphExt,TabPFN / 2c,6,0.6418524999999999
+Real-world & Sim-to-Real,DaphExt,TabPFN / 2c,8,0.6354474999999999
+Real-world & Sim-to-Real,DaphExt,TipPFN / 0c,1,0.40126999999999996
+Real-world & Sim-to-Real,DaphExt,TipPFN / 0c,2,0.44878999999999997
+Real-world & Sim-to-Real,DaphExt,TipPFN / 0c,4,0.48171875000000003
+Real-world & Sim-to-Real,DaphExt,TipPFN / 0c,6,0.5608424999999999
+Real-world & Sim-to-Real,DaphExt,TipPFN / 0c,8,0.6096025
+Real-world & Sim-to-Real,DaphExt,TipPFN / 1c,1,0.774695
+Real-world & Sim-to-Real,DaphExt,TipPFN / 1c,2,0.72706
+Real-world & Sim-to-Real,DaphExt,TipPFN / 1c,4,0.6903212499999999
+Real-world & Sim-to-Real,DaphExt,TipPFN / 1c,6,0.7002775
+Real-world & Sim-to-Real,DaphExt,TipPFN / 1c,8,0.69485375
+Real-world & Sim-to-Real,DaphExt,TipPFN / 2c,1,0.94005
+Real-world & Sim-to-Real,DaphExt,TipPFN / 2c,2,0.89711125
+Real-world & Sim-to-Real,DaphExt,TipPFN / 2c,4,0.8360937500000001
+Real-world & Sim-to-Real,DaphExt,TipPFN / 2c,6,0.7684
+Real-world & Sim-to-Real,DaphExt,TipPFN / 2c,8,0.71819
+Real-world & Sim-to-Real,SWEC-iEEG,Bury / best,10,0.5076347602061039
+Real-world & Sim-to-Real,SWEC-iEEG,Bury / best,20,0.5310072334522394
+Real-world & Sim-to-Real,SWEC-iEEG,Bury / best,30,0.512133372968688
+Real-world & Sim-to-Real,SWEC-iEEG,Bury / best,40,0.5183462148236228
+Real-world & Sim-to-Real,SWEC-iEEG,Bury / best,60,0.5612564407451448
+Real-world & Sim-to-Real,SWEC-iEEG,Bury / best,80,0.6162059056678557
+Real-world & Sim-to-Real,SWEC-iEEG,DEWS / best,10,0.5233303606817281
+Real-world & Sim-to-Real,SWEC-iEEG,DEWS / best,20,0.4897505449861276
+Real-world & Sim-to-Real,SWEC-iEEG,DEWS / best,30,0.5410671819262782
+Real-world & Sim-to-Real,SWEC-iEEG,DEWS / best,40,0.5483972453428458
+Real-world & Sim-to-Real,SWEC-iEEG,DEWS / best,60,0.5654813218390804
+Real-world & Sim-to-Real,SWEC-iEEG,DEWS / best,80,0.47894867221561627
+Real-world & Sim-to-Real,SWEC-iEEG,Huang / best,10,0.5098469084423305
+Real-world & Sim-to-Real,SWEC-iEEG,Huang / best,20,0.47169787950852166
+Real-world & Sim-to-Real,SWEC-iEEG,Huang / best,30,0.46998860483551325
+Real-world & Sim-to-Real,SWEC-iEEG,Huang / best,40,0.48646204914783986
+Real-world & Sim-to-Real,SWEC-iEEG,Huang / best,60,0.49250644074514466
+Real-world & Sim-to-Real,SWEC-iEEG,Huang / best,80,0.4992915180340864
+Real-world & Sim-to-Real,SWEC-iEEG,TabPFN / 1c,10,0.4887080525829039
+Real-world & Sim-to-Real,SWEC-iEEG,TabPFN / 1c,20,0.4880895759017044
+Real-world & Sim-to-Real,SWEC-iEEG,TabPFN / 1c,30,0.4886279561368741
+Real-world & Sim-to-Real,SWEC-iEEG,TabPFN / 1c,40,0.4885016184436517
+Real-world & Sim-to-Real,SWEC-iEEG,TabPFN / 1c,60,0.4889846743295019
+Real-world & Sim-to-Real,SWEC-iEEG,TabPFN / 1c,80,0.4885140044920068
+Real-world & Sim-to-Real,SWEC-iEEG,TabPFN / 2c,10,0.5149057834588453
+Real-world & Sim-to-Real,SWEC-iEEG,TabPFN / 2c,20,0.5121544292508918
+Real-world & Sim-to-Real,SWEC-iEEG,TabPFN / 2c,30,0.5029833861804731
+Real-world & Sim-to-Real,SWEC-iEEG,TabPFN / 2c,40,0.5038000396353548
+Real-world & Sim-to-Real,SWEC-iEEG,TabPFN / 2c,60,0.5040960661910423
+Real-world & Sim-to-Real,SWEC-iEEG,TabPFN / 2c,80,0.49767596446029866
+Real-world & Sim-to-Real,SWEC-iEEG,TipPFN / 0c,10,0.5285414808759413
+Real-world & Sim-to-Real,SWEC-iEEG,TipPFN / 0c,20,0.5041617122473246
+Real-world & Sim-to-Real,SWEC-iEEG,TipPFN / 0c,30,0.49366608452239386
+Real-world & Sim-to-Real,SWEC-iEEG,TipPFN / 0c,40,0.4808152497027348
+Real-world & Sim-to-Real,SWEC-iEEG,TipPFN / 0c,60,0.25814351714229095
+Real-world & Sim-to-Real,SWEC-iEEG,TipPFN / 0c,80,0.3970973295679746
+Real-world & Sim-to-Real,SWEC-iEEG,TipPFN / 1c,10,0.48113439688201876
+Real-world & Sim-to-Real,SWEC-iEEG,TipPFN / 1c,20,0.4737114381027877
+Real-world & Sim-to-Real,SWEC-iEEG,TipPFN / 1c,30,0.4858551327784384
+Real-world & Sim-to-Real,SWEC-iEEG,TipPFN / 1c,40,0.4942264499933942
+Real-world & Sim-to-Real,SWEC-iEEG,TipPFN / 1c,60,0.3739434700753072
+Real-world & Sim-to-Real,SWEC-iEEG,TipPFN / 1c,80,0.7613414916105166
+Real-world & Sim-to-Real,SWEC-iEEG,TipPFN / 2c,10,0.4881882514202669
+Real-world & Sim-to-Real,SWEC-iEEG,TipPFN / 2c,20,0.4897992634429912
+Real-world & Sim-to-Real,SWEC-iEEG,TipPFN / 2c,30,0.4970430373893513
+Real-world & Sim-to-Real,SWEC-iEEG,TipPFN / 2c,40,0.49502824019024966
+Real-world & Sim-to-Real,SWEC-iEEG,TipPFN / 2c,60,0.5310885685031048
+Real-world & Sim-to-Real,SWEC-iEEG,TipPFN / 2c,80,0.5345537719645924
+Real-world & Sim-to-Real,TAC,Bury / best,5,0.6072914351851851
+Real-world & Sim-to-Real,TAC,Bury / best,10,0.5482210648148148
+Real-world & Sim-to-Real,TAC,Bury / best,15,0.5092094907407407
+Real-world & Sim-to-Real,TAC,Bury / best,20,0.4452643518518518
+Real-world & Sim-to-Real,TAC,Bury / best,25,0.4157212962962962
+Real-world & Sim-to-Real,TAC,Bury / best,30,0.40567592592592594
+Real-world & Sim-to-Real,TAC,Bury / best,40,0.43937523148148144
+Real-world & Sim-to-Real,TAC,Bury / best,60,0.4214648148148148
+Real-world & Sim-to-Real,TAC,Bury / best,80,0.49466574074074066
+Real-world & Sim-to-Real,TAC,DEWS / best,5,0.6155156250000001
+Real-world & Sim-to-Real,TAC,DEWS / best,10,0.58253125
+Real-world & Sim-to-Real,TAC,DEWS / best,15,0.584359375
+Real-world & Sim-to-Real,TAC,DEWS / best,20,0.5923437500000002
+Real-world & Sim-to-Real,TAC,DEWS / best,25,0.5917031250000001
+Real-world & Sim-to-Real,TAC,DEWS / best,30,0.5873125000000001
+Real-world & Sim-to-Real,TAC,DEWS / best,40,0.5465625000000001
+Real-world & Sim-to-Real,TAC,DEWS / best,60,0.5028125
+Real-world & Sim-to-Real,TAC,DEWS / best,80,0.4785312499999999
+Real-world & Sim-to-Real,TAC,Huang / best,5,0.47481250000000025
+Real-world & Sim-to-Real,TAC,Huang / best,10,0.5469687499999999
+Real-world & Sim-to-Real,TAC,Huang / best,15,0.5118124999999999
+Real-world & Sim-to-Real,TAC,Huang / best,20,0.5473437499999999
+Real-world & Sim-to-Real,TAC,Huang / best,25,0.46032812500000003
+Real-world & Sim-to-Real,TAC,Huang / best,30,0.55009375
+Real-world & Sim-to-Real,TAC,Huang / best,40,0.511953125
+Real-world & Sim-to-Real,TAC,Huang / best,60,0.5475000000000001
+Real-world & Sim-to-Real,TAC,Huang / best,80,0.5448124999999999
+Real-world & Sim-to-Real,TAC,TabPFN / 1c,5,0.529264236111111
+Real-world & Sim-to-Real,TAC,TabPFN / 1c,10,0.5254510416666667
+Real-world & Sim-to-Real,TAC,TabPFN / 1c,15,0.5266392361111112
+Real-world & Sim-to-Real,TAC,TabPFN / 1c,20,0.5291663194444445
+Real-world & Sim-to-Real,TAC,TabPFN / 1c,25,0.5270743055555556
+Real-world & Sim-to-Real,TAC,TabPFN / 1c,30,0.5357916666666667
+Real-world & Sim-to-Real,TAC,TabPFN / 1c,40,0.5285229166666666
+Real-world & Sim-to-Real,TAC,TabPFN / 1c,60,0.5317850694444444
+Real-world & Sim-to-Real,TAC,TabPFN / 1c,80,0.5336715277777778
+Real-world & Sim-to-Real,TAC,TabPFN / 2c,5,0.4873975694444444
+Real-world & Sim-to-Real,TAC,TabPFN / 2c,10,0.48377430555555556
+Real-world & Sim-to-Real,TAC,TabPFN / 2c,15,0.46856736111111114
+Real-world & Sim-to-Real,TAC,TabPFN / 2c,20,0.4784982638888889
+Real-world & Sim-to-Real,TAC,TabPFN / 2c,25,0.4765204861111111
+Real-world & Sim-to-Real,TAC,TabPFN / 2c,30,0.4783315972222223
+Real-world & Sim-to-Real,TAC,TabPFN / 2c,40,0.47583125
+Real-world & Sim-to-Real,TAC,TabPFN / 2c,60,0.4721409722222222
+Real-world & Sim-to-Real,TAC,TabPFN / 2c,80,0.47363368055555555
+Real-world & Sim-to-Real,TAC,TipPFN / 0c,5,0.6169774305555557
+Real-world & Sim-to-Real,TAC,TipPFN / 0c,10,0.5673819444444445
+Real-world & Sim-to-Real,TAC,TipPFN / 0c,15,0.5390590277777779
+Real-world & Sim-to-Real,TAC,TipPFN / 0c,20,0.5215434027777778
+Real-world & Sim-to-Real,TAC,TipPFN / 0c,25,0.5113177083333333
+Real-world & Sim-to-Real,TAC,TipPFN / 0c,30,0.5083090277777778
+Real-world & Sim-to-Real,TAC,TipPFN / 0c,40,0.514342013888889
+Real-world & Sim-to-Real,TAC,TipPFN / 0c,60,0.4629635416666666
+Real-world & Sim-to-Real,TAC,TipPFN / 0c,80,0.5489930555555557
+Real-world & Sim-to-Real,TAC,TipPFN / 1c,5,0.5219659722222223
+Real-world & Sim-to-Real,TAC,TipPFN / 1c,10,0.5165618055555556
+Real-world & Sim-to-Real,TAC,TipPFN / 1c,15,0.5163708333333333
+Real-world & Sim-to-Real,TAC,TipPFN / 1c,20,0.518059375
+Real-world & Sim-to-Real,TAC,TipPFN / 1c,25,0.5193711805555556
+Real-world & Sim-to-Real,TAC,TipPFN / 1c,30,0.5240177083333333
+Real-world & Sim-to-Real,TAC,TipPFN / 1c,40,0.5251072916666668
+Real-world & Sim-to-Real,TAC,TipPFN / 1c,60,0.5183284722222223
+Real-world & Sim-to-Real,TAC,TipPFN / 1c,80,0.4080454861111111
+Real-world & Sim-to-Real,TAC,TipPFN / 2c,5,0.5581090277777779
+Real-world & Sim-to-Real,TAC,TipPFN / 2c,10,0.5389684027777778
+Real-world & Sim-to-Real,TAC,TipPFN / 2c,15,0.5223149305555557
+Real-world & Sim-to-Real,TAC,TipPFN / 2c,20,0.5017524305555555
+Real-world & Sim-to-Real,TAC,TipPFN / 2c,25,0.49932013888888893
+Real-world & Sim-to-Real,TAC,TipPFN / 2c,30,0.4975295138888889
+Real-world & Sim-to-Real,TAC,TipPFN / 2c,40,0.5058527777777779
+Real-world & Sim-to-Real,TAC,TipPFN / 2c,60,0.5358930555555556
+Real-world & Sim-to-Real,TAC,TipPFN / 2c,80,0.49319548611111114
+Canonical,B-Fold,Bury / best,10,0.8485781250000001
+Canonical,B-Fold,Bury / best,20,0.7715104166666666
+Canonical,B-Fold,Bury / best,30,0.701578125
+Canonical,B-Fold,Bury / best,40,0.6720156249999999
+Canonical,B-Fold,Bury / best,60,0.5900165289256198
+Canonical,B-Fold,Bury / best,80,0.59560546875
+Canonical,B-Fold,DEWS / best,10,0.7095859375
+Canonical,B-Fold,DEWS / best,20,0.6787421874999998
+Canonical,B-Fold,DEWS / best,30,0.6180078124999999
+Canonical,B-Fold,DEWS / best,40,0.5507578125
+Canonical,B-Fold,DEWS / best,60,0.6186796875
+Canonical,B-Fold,DEWS / best,80,0.6205937499999999
+Canonical,B-Fold,Huang / best,10,0.4522265625000001
+Canonical,B-Fold,Huang / best,20,0.45999999999999996
+Canonical,B-Fold,Huang / best,30,0.46457812500000006
+Canonical,B-Fold,Huang / best,40,0.46128906249999996
+Canonical,B-Fold,Huang / best,60,0.47973437500000005
+Canonical,B-Fold,Huang / best,80,0.45409375
+Canonical,B-Fold,TabPFN / 1c,10,0.5869377162629758
+Canonical,B-Fold,TabPFN / 1c,20,0.5930795847750864
+Canonical,B-Fold,TabPFN / 1c,30,0.5862456747404844
+Canonical,B-Fold,TabPFN / 1c,40,0.5808823529411764
+Canonical,B-Fold,TabPFN / 1c,60,0.5642733564013841
+Canonical,B-Fold,TabPFN / 1c,80,0.531228373702422
+Canonical,B-Fold,TabPFN / 2c,10,0.8185121107266436
+Canonical,B-Fold,TabPFN / 2c,20,0.8189446366782007
+Canonical,B-Fold,TabPFN / 2c,30,0.8076124567474048
+Canonical,B-Fold,TabPFN / 2c,40,0.794636678200692
+Canonical,B-Fold,TabPFN / 2c,60,0.7523356401384083
+Canonical,B-Fold,TabPFN / 2c,80,0.7211937716262976
+Canonical,B-Fold,TipPFN / 0c,10,0.8905312499999999
+Canonical,B-Fold,TipPFN / 0c,20,0.893359375
+Canonical,B-Fold,TipPFN / 0c,30,0.895234375
+Canonical,B-Fold,TipPFN / 0c,40,0.89315625
+Canonical,B-Fold,TipPFN / 0c,60,0.8658181818181818
+Canonical,B-Fold,TipPFN / 0c,80,0.81884765625
+Canonical,B-Fold,TipPFN / 1c,10,0.9626874999999998
+Canonical,B-Fold,TipPFN / 1c,20,0.9590156250000001
+Canonical,B-Fold,TipPFN / 1c,30,0.959
+Canonical,B-Fold,TipPFN / 1c,40,0.9508906249999999
+Canonical,B-Fold,TipPFN / 1c,60,0.9068099173553719
+Canonical,B-Fold,TipPFN / 1c,80,0.837353515625
+Canonical,B-Fold,TipPFN / 2c,10,0.9682031250000002
+Canonical,B-Fold,TipPFN / 2c,20,0.9644999999999999
+Canonical,B-Fold,TipPFN / 2c,30,0.968
+Canonical,B-Fold,TipPFN / 2c,40,0.962890625
+Canonical,B-Fold,TipPFN / 2c,60,0.9454876033057852
+Canonical,B-Fold,TipPFN / 2c,80,0.9185546875
+Canonical,B-Fold,Zhuge / best,10,0.6520468750000001
+Canonical,B-Fold,Zhuge / best,20,0.5394375
+Canonical,B-Fold,Zhuge / best,30,0.48999999999999994
+Canonical,B-Fold,Zhuge / best,40,0.5003593749999999
+Canonical,B-Fold,Zhuge / best,60,0.46158677685950417
+Canonical,B-Fold,Zhuge / best,80,0.4884765625
+Canonical,B-Hopf,Bury / best,10,0.8909310469750032
+Canonical,B-Hopf,Bury / best,20,0.8848810530129209
+Canonical,B-Hopf,Bury / best,30,0.8537736988286438
+Canonical,B-Hopf,Bury / best,40,0.8412631324719234
+Canonical,B-Hopf,Bury / best,60,0.7979644970414203
+Canonical,B-Hopf,Bury / best,80,0.7823302469135803
+Canonical,B-Hopf,DEWS / best,10,0.6462866803526144
+Canonical,B-Hopf,DEWS / best,20,0.6253471802922352
+Canonical,B-Hopf,DEWS / best,30,0.6455077889143823
+Canonical,B-Hopf,DEWS / best,40,0.6821760656925492
+Canonical,B-Hopf,DEWS / best,60,0.646618765849535
+Canonical,B-Hopf,DEWS / best,80,0.5668940949160729
+Canonical,B-Hopf,Huang / best,10,0.5122871633860645
+Canonical,B-Hopf,Huang / best,20,0.5132954957130782
+Canonical,B-Hopf,Huang / best,30,0.514225335104456
+Canonical,B-Hopf,Huang / best,40,0.4735297669363603
+Canonical,B-Hopf,Huang / best,60,0.481511894698708
+Canonical,B-Hopf,Huang / best,80,0.4794167371090447
+Canonical,B-Hopf,TabPFN / 1c,10,0.6569597721609114
+Canonical,B-Hopf,TabPFN / 1c,20,0.6567817728729085
+Canonical,B-Hopf,TabPFN / 1c,30,0.6573157707369169
+Canonical,B-Hopf,TabPFN / 1c,40,0.6493414026343894
+Canonical,B-Hopf,TabPFN / 1c,60,0.6260946956212174
+Canonical,B-Hopf,TabPFN / 1c,80,0.5922748309006763
+Canonical,B-Hopf,TabPFN / 2c,10,0.8517977928088287
+Canonical,B-Hopf,TabPFN / 2c,20,0.8483446066215736
+Canonical,B-Hopf,TabPFN / 2c,30,0.8515129939480243
+Canonical,B-Hopf,TabPFN / 2c,40,0.8366678533285865
+Canonical,B-Hopf,TabPFN / 2c,60,0.7911712353150587
+Canonical,B-Hopf,TabPFN / 2c,80,0.7405482378070487
+Canonical,B-Hopf,TipPFN / 0c,10,0.8662118101678542
+Canonical,B-Hopf,TipPFN / 0c,20,0.8526747977297429
+Canonical,B-Hopf,TipPFN / 0c,30,0.8208791208791208
+Canonical,B-Hopf,TipPFN / 0c,40,0.8355874894336432
+Canonical,B-Hopf,TipPFN / 0c,60,0.8786745562130178
+Canonical,B-Hopf,TipPFN / 0c,80,0.9124228395061728
+Canonical,B-Hopf,TipPFN / 1c,10,0.9266996739524214
+Canonical,B-Hopf,TipPFN / 1c,20,0.9318258664412511
+Canonical,B-Hopf,TipPFN / 1c,30,0.9427907257577587
+Canonical,B-Hopf,TipPFN / 1c,40,0.9516845791571067
+Canonical,B-Hopf,TipPFN / 1c,60,0.9443313609467456
+Canonical,B-Hopf,TipPFN / 1c,80,0.9156635802469136
+Canonical,B-Hopf,TipPFN / 2c,10,0.9580606206979834
+Canonical,B-Hopf,TipPFN / 2c,20,0.958175341142374
+Canonical,B-Hopf,TipPFN / 2c,30,0.9569979471078373
+Canonical,B-Hopf,TipPFN / 2c,40,0.9571428571428571
+Canonical,B-Hopf,TipPFN / 2c,60,0.9632544378698226
+Canonical,B-Hopf,TipPFN / 2c,80,0.9176697530864197
+Canonical,B-Hopf,Zhuge / best,10,0.694420963651733
+Canonical,B-Hopf,Zhuge / best,20,0.6906774544137182
+Canonical,B-Hopf,Zhuge / best,30,0.6667914503079336
+Canonical,B-Hopf,Zhuge / best,40,0.663301533631204
+Canonical,B-Hopf,Zhuge / best,60,0.6433609467455621
+Canonical,B-Hopf,Zhuge / best,80,0.6301697530864198
+Canonical,B-Trans.,Bury / best,10,0.7931043029942494
+Canonical,B-Trans.,Bury / best,20,0.7798681340471939
+Canonical,B-Trans.,Bury / best,30,0.766235375768392
+Canonical,B-Trans.,Bury / best,40,0.7189420979575649
+Canonical,B-Trans.,Bury / best,60,0.685789524083118
+Canonical,B-Trans.,Bury / best,80,0.5886923343739161
+Canonical,B-Trans.,DEWS / best,10,0.5256977777777778
+Canonical,B-Trans.,DEWS / best,20,0.5210044444444443
+Canonical,B-Trans.,DEWS / best,30,0.52976
+Canonical,B-Trans.,DEWS / best,40,0.5860088888888889
+Canonical,B-Trans.,DEWS / best,60,0.5254755555555556
+Canonical,B-Trans.,DEWS / best,80,0.5692711111111112
+Canonical,B-Trans.,Huang / best,10,0.4551606186793576
+Canonical,B-Trans.,Huang / best,20,0.46482748364069
+Canonical,B-Trans.,Huang / best,30,0.47523795359904825
+Canonical,B-Trans.,Huang / best,40,0.4273497917906008
+Canonical,B-Trans.,Huang / best,60,0.43567816775728724
+Canonical,B-Trans.,Huang / best,80,0.45694527067221885
+Canonical,B-Trans.,TabPFN / 1c,10,0.5903739612188366
+Canonical,B-Trans.,TabPFN / 1c,20,0.5900277008310247
+Canonical,B-Trans.,TabPFN / 1c,30,0.5893351800554016
+Canonical,B-Trans.,TabPFN / 1c,40,0.5834487534626038
+Canonical,B-Trans.,TabPFN / 1c,60,0.5706371191135735
+Canonical,B-Trans.,TabPFN / 1c,80,0.5616343490304708
+Canonical,B-Trans.,TabPFN / 2c,10,0.8282548476454294
+Canonical,B-Trans.,TabPFN / 2c,20,0.8206371191135734
+Canonical,B-Trans.,TabPFN / 2c,30,0.8140581717451525
+Canonical,B-Trans.,TabPFN / 2c,40,0.8074792243767313
+Canonical,B-Trans.,TabPFN / 2c,60,0.7929362880886427
+Canonical,B-Trans.,TabPFN / 2c,80,0.777354570637119
+Canonical,B-Trans.,TipPFN / 0c,10,0.8555919095776323
+Canonical,B-Trans.,TipPFN / 0c,20,0.8701665675193336
+Canonical,B-Trans.,TipPFN / 0c,30,0.8970107079119571
+Canonical,B-Trans.,TipPFN / 0c,40,0.8488994646044021
+Canonical,B-Trans.,TipPFN / 0c,60,0.8665900603274922
+Canonical,B-Trans.,TipPFN / 0c,80,0.84630593132154
+Canonical,B-Trans.,TipPFN / 1c,10,0.9124776918500894
+Canonical,B-Trans.,TipPFN / 1c,20,0.9293575252825701
+Canonical,B-Trans.,TipPFN / 1c,30,0.9292088042831649
+Canonical,B-Trans.,TipPFN / 1c,40,0.925788221296847
+Canonical,B-Trans.,TipPFN / 1c,60,0.9159149669635163
+Canonical,B-Trans.,TipPFN / 1c,80,0.9356919875130073
+Canonical,B-Trans.,TipPFN / 2c,10,0.9483194527067221
+Canonical,B-Trans.,TipPFN / 2c,20,0.9491374182034503
+Canonical,B-Trans.,TipPFN / 2c,30,0.9533759666864962
+Canonical,B-Trans.,TipPFN / 2c,40,0.9514425936942296
+Canonical,B-Trans.,TipPFN / 2c,60,0.9445274346452168
+Canonical,B-Trans.,TipPFN / 2c,80,0.9542143600416235
+Canonical,B-Trans.,Zhuge / best,10,0.5080309339678762
+Canonical,B-Trans.,Zhuge / best,20,0.49494348602022614
+Canonical,B-Trans.,Zhuge / best,30,0.47412254610350973
+Canonical,B-Trans.,Zhuge / best,40,0.47501487209994053
+Canonical,B-Trans.,Zhuge / best,60,0.43700086182131576
+Canonical,B-Trans.,Zhuge / best,80,0.35796045785639957
+Semi-real,B-AMOC,Bury / best,10,0.9982853223593965
+Semi-real,B-AMOC,Bury / best,20,0.997256515775034
+Semi-real,B-AMOC,Bury / best,30,0.9893689986282578
+Semi-real,B-AMOC,Bury / best,40,0.9681069958847738
+Semi-real,B-AMOC,Bury / best,60,0.8692041522491349
+Semi-real,B-AMOC,Bury / best,80,0.865406427221172
+Semi-real,B-AMOC,DEWS / best,10,1.0
+Semi-real,B-AMOC,DEWS / best,20,0.9897119341563784
+Semi-real,B-AMOC,DEWS / best,30,0.955761316872428
+Semi-real,B-AMOC,DEWS / best,40,0.8938614540466393
+Semi-real,B-AMOC,DEWS / best,60,0.8655692729766805
+Semi-real,B-AMOC,DEWS / best,80,0.843792866941015
+Semi-real,B-AMOC,Huang / best,10,0.3882030178326475
+Semi-real,B-AMOC,Huang / best,20,0.5113168724279834
+Semi-real,B-AMOC,Huang / best,30,0.5562414266117969
+Semi-real,B-AMOC,Huang / best,40,0.5672153635116598
+Semi-real,B-AMOC,Huang / best,60,0.5449245541838135
+Semi-real,B-AMOC,Huang / best,80,0.4849108367626885
+Semi-real,B-AMOC,TabPFN / 1c,10,0.6671597633136095
+Semi-real,B-AMOC,TabPFN / 1c,20,0.6656804733727811
+Semi-real,B-AMOC,TabPFN / 1c,30,0.6508875739644971
+Semi-real,B-AMOC,TabPFN / 1c,40,0.6198224852071006
+Semi-real,B-AMOC,TabPFN / 1c,60,0.57396449704142
+Semi-real,B-AMOC,TabPFN / 1c,80,0.5192307692307692
+Semi-real,B-AMOC,TabPFN / 2c,10,0.8905325443786983
+Semi-real,B-AMOC,TabPFN / 2c,20,0.8801775147928994
+Semi-real,B-AMOC,TabPFN / 2c,30,0.8520710059171599
+Semi-real,B-AMOC,TabPFN / 2c,40,0.8298816568047338
+Semi-real,B-AMOC,TabPFN / 2c,60,0.7928994082840237
+Semi-real,B-AMOC,TabPFN / 2c,80,0.7071005917159763
+Semi-real,B-AMOC,TipPFN / 0c,10,0.9502743484224967
+Semi-real,B-AMOC,TipPFN / 0c,20,0.8755144032921811
+Semi-real,B-AMOC,TipPFN / 0c,30,0.8696844993141288
+Semi-real,B-AMOC,TipPFN / 0c,40,0.8607681755829905
+Semi-real,B-AMOC,TipPFN / 0c,60,0.7866349480968858
+Semi-real,B-AMOC,TipPFN / 0c,80,0.7758034026465028
+Semi-real,B-AMOC,TipPFN / 1c,10,0.9190672153635117
+Semi-real,B-AMOC,TipPFN / 1c,20,0.9125514403292183
+Semi-real,B-AMOC,TipPFN / 1c,30,0.9026063100137176
+Semi-real,B-AMOC,TipPFN / 1c,40,0.9063786008230453
+Semi-real,B-AMOC,TipPFN / 1c,60,0.9018166089965398
+Semi-real,B-AMOC,TipPFN / 1c,80,0.8448015122873347
+Semi-real,B-AMOC,TipPFN / 2c,10,0.9547325102880659
+Semi-real,B-AMOC,TipPFN / 2c,20,0.9513031550068588
+Semi-real,B-AMOC,TipPFN / 2c,30,0.9597050754458161
+Semi-real,B-AMOC,TipPFN / 2c,40,0.9478737997256518
+Semi-real,B-AMOC,TipPFN / 2c,60,0.9198961937716262
+Semi-real,B-AMOC,TipPFN / 2c,80,0.9075614366729677
+Semi-real,B-AMOC,Zhuge / best,10,0.7407407407407408
+Semi-real,B-AMOC,Zhuge / best,20,0.7400548696844993
+Semi-real,B-AMOC,Zhuge / best,30,0.7263374485596709
+Semi-real,B-AMOC,Zhuge / best,40,0.6978737997256516
+Semi-real,B-AMOC,Zhuge / best,60,0.610553633217993
+Semi-real,B-AMOC,Zhuge / best,80,0.5604914933837429
+Semi-real,B-Harv.,Bury / best,10,0.9968749999999998
+Semi-real,B-Harv.,Bury / best,20,0.9956250000000001
+Semi-real,B-Harv.,Bury / best,30,0.9925
+Semi-real,B-Harv.,Bury / best,40,0.9868749999999998
+Semi-real,B-Harv.,Bury / best,60,0.965702479338843
+Semi-real,B-Harv.,Bury / best,80,0.8625000000000002
+Semi-real,B-Harv.,DEWS / best,10,0.9740625000000002
+Semi-real,B-Harv.,DEWS / best,20,0.9525
+Semi-real,B-Harv.,DEWS / best,30,0.9049999999999999
+Semi-real,B-Harv.,DEWS / best,40,0.8962499999999999
+Semi-real,B-Harv.,DEWS / best,60,0.896875
+Semi-real,B-Harv.,DEWS / best,80,0.8581249999999999
+Semi-real,B-Harv.,Huang / best,10,0.9331250000000001
+Semi-real,B-Harv.,Huang / best,20,0.9162500000000001
+Semi-real,B-Harv.,Huang / best,30,0.9018750000000001
+Semi-real,B-Harv.,Huang / best,40,0.883125
+Semi-real,B-Harv.,Huang / best,60,0.8324999999999999
+Semi-real,B-Harv.,Huang / best,80,0.77375
+Semi-real,B-Harv.,TabPFN / 1c,10,0.7324263038548753
+Semi-real,B-Harv.,TabPFN / 1c,20,0.7163265306122448
+Semi-real,B-Harv.,TabPFN / 1c,30,0.7038548752834467
+Semi-real,B-Harv.,TabPFN / 1c,40,0.7068027210884352
+Semi-real,B-Harv.,TabPFN / 1c,60,0.6587301587301587
+Semi-real,B-Harv.,TabPFN / 1c,80,0.590249433106576
+Semi-real,B-Harv.,TabPFN / 2c,10,0.8290249433106576
+Semi-real,B-Harv.,TabPFN / 2c,20,0.8287981859410429
+Semi-real,B-Harv.,TabPFN / 2c,30,0.8297052154195012
+Semi-real,B-Harv.,TabPFN / 2c,40,0.8356009070294783
+Semi-real,B-Harv.,TabPFN / 2c,60,0.7993197278911565
+Semi-real,B-Harv.,TabPFN / 2c,80,0.7362811791383219
+Semi-real,B-Harv.,TipPFN / 0c,10,0.8400000000000001
+Semi-real,B-Harv.,TipPFN / 0c,20,0.8225
+Semi-real,B-Harv.,TipPFN / 0c,30,0.8087500000000001
+Semi-real,B-Harv.,TipPFN / 0c,40,0.8887499999999999
+Semi-real,B-Harv.,TipPFN / 0c,60,0.862190082644628
+Semi-real,B-Harv.,TipPFN / 0c,80,0.8555555555555555
+Semi-real,B-Harv.,TipPFN / 1c,10,0.9475
+Semi-real,B-Harv.,TipPFN / 1c,20,0.9518749999999999
+Semi-real,B-Harv.,TipPFN / 1c,30,0.9525
+Semi-real,B-Harv.,TipPFN / 1c,40,0.9656249999999998
+Semi-real,B-Harv.,TipPFN / 1c,60,0.9646694214876034
+Semi-real,B-Harv.,TipPFN / 1c,80,0.9652777777777777
+Semi-real,B-Harv.,TipPFN / 2c,10,0.9668749999999999
+Semi-real,B-Harv.,TipPFN / 2c,20,0.969375
+Semi-real,B-Harv.,TipPFN / 2c,30,0.969375
+Semi-real,B-Harv.,TipPFN / 2c,40,0.9800000000000001
+Semi-real,B-Harv.,TipPFN / 2c,60,0.978305785123967
+Semi-real,B-Harv.,TipPFN / 2c,80,0.9784722222222223
+Semi-real,B-Harv.,Zhuge / best,10,0.761875
+Semi-real,B-Harv.,Zhuge / best,20,0.7531250000000002
+Semi-real,B-Harv.,Zhuge / best,30,0.7312499999999998
+Semi-real,B-Harv.,Zhuge / best,40,0.7356250000000001
+Semi-real,B-Harv.,Zhuge / best,60,0.7332644628099173
+Semi-real,B-Harv.,Zhuge / best,80,0.6909722222222222
+Semi-real,B-RM Hopf,Bury / best,10,0.6800374753451677
+Semi-real,B-RM Hopf,Bury / best,20,0.6151005917159764
+Semi-real,B-RM Hopf,Bury / best,30,0.6424615384615385
+Semi-real,B-RM Hopf,Bury / best,40,0.576378698224852
+Semi-real,B-RM Hopf,Bury / best,60,0.6328613077884214
+Semi-real,B-RM Hopf,Bury / best,80,0.6840236686390533
+Semi-real,B-RM Hopf,DEWS / best,10,0.533076923076923
+Semi-real,B-RM Hopf,DEWS / best,20,0.5473846153846155
+Semi-real,B-RM Hopf,DEWS / best,30,0.6146745562130178
+Semi-real,B-RM Hopf,DEWS / best,40,0.6110532544378697
+Semi-real,B-RM Hopf,DEWS / best,60,0.5384733727810651
+Semi-real,B-RM Hopf,DEWS / best,80,0.4982366863905325
+Semi-real,B-RM Hopf,Huang / best,10,0.4908757396449704
+Semi-real,B-RM Hopf,Huang / best,20,0.4111715976331361
+Semi-real,B-RM Hopf,Huang / best,30,0.5484260355029587
+Semi-real,B-RM Hopf,Huang / best,40,0.4432426035502958
+Semi-real,B-RM Hopf,Huang / best,60,0.5374201183431954
+Semi-real,B-RM Hopf,Huang / best,80,0.4733727810650888
+Semi-real,B-RM Hopf,TabPFN / 1c,10,0.513888888888889
+Semi-real,B-RM Hopf,TabPFN / 1c,20,0.5092592592592593
+Semi-real,B-RM Hopf,TabPFN / 1c,30,0.5111882716049383
+Semi-real,B-RM Hopf,TabPFN / 1c,40,0.4992283950617284
+Semi-real,B-RM Hopf,TabPFN / 1c,60,0.49074074074074076
+Semi-real,B-RM Hopf,TabPFN / 1c,80,0.46990740740740744
+Semi-real,B-RM Hopf,TabPFN / 2c,10,0.7461419753086421
+Semi-real,B-RM Hopf,TabPFN / 2c,20,0.7137345679012345
+Semi-real,B-RM Hopf,TabPFN / 2c,30,0.7091049382716051
+Semi-real,B-RM Hopf,TabPFN / 2c,40,0.6967592592592593
+Semi-real,B-RM Hopf,TabPFN / 2c,60,0.6535493827160492
+Semi-real,B-RM Hopf,TabPFN / 2c,80,0.6126543209876543
+Semi-real,B-RM Hopf,TipPFN / 0c,10,0.8064733727810651
+Semi-real,B-RM Hopf,TipPFN / 0c,20,0.7795976331360945
+Semi-real,B-RM Hopf,TipPFN / 0c,30,0.7868047337278107
+Semi-real,B-RM Hopf,TipPFN / 0c,40,0.7247218934911241
+Semi-real,B-RM Hopf,TipPFN / 0c,60,0.7515201999167014
+Semi-real,B-RM Hopf,TipPFN / 0c,80,0.7635355029585799
+Semi-real,B-RM Hopf,TipPFN / 1c,10,0.8657988165680475
+Semi-real,B-RM Hopf,TipPFN / 1c,20,0.8487573964497044
+Semi-real,B-RM Hopf,TipPFN / 1c,30,0.8395029585798817
+Semi-real,B-RM Hopf,TipPFN / 1c,40,0.813585798816568
+Semi-real,B-RM Hopf,TipPFN / 1c,60,0.7939400249895876
+Semi-real,B-RM Hopf,TipPFN / 1c,80,0.8149408284023668
+Semi-real,B-RM Hopf,TipPFN / 2c,10,0.9250650887573963
+Semi-real,B-RM Hopf,TipPFN / 2c,20,0.920473372781065
+Semi-real,B-RM Hopf,TipPFN / 2c,30,0.917585798816568
+Semi-real,B-RM Hopf,TipPFN / 2c,40,0.9013017751479289
+Semi-real,B-RM Hopf,TipPFN / 2c,60,0.8810912119950022
+Semi-real,B-RM Hopf,TipPFN / 2c,80,0.8812869822485206
+Semi-real,B-RM Hopf,Zhuge / best,10,0.4407573964497041
+Semi-real,B-RM Hopf,Zhuge / best,20,0.3999763313609466
+Semi-real,B-RM Hopf,Zhuge / best,30,0.406603550295858
+Semi-real,B-RM Hopf,Zhuge / best,40,0.39637869822485206
+Semi-real,B-RM Hopf,Zhuge / best,60,0.4172844648063306
+Semi-real,B-RM Hopf,Zhuge / best,80,0.47352071005917146
+Semi-real,B-RM TC,Bury / best,10,0.7784642733263961
+Semi-real,B-RM TC,Bury / best,20,0.7578043704474506
+Semi-real,B-RM TC,Bury / best,30,0.810397155740548
+Semi-real,B-RM TC,Bury / best,40,0.7832986472424558
+Semi-real,B-RM TC,Bury / best,60,0.7457959183673469
+Semi-real,B-RM TC,Bury / best,80,0.8256055363321799
+Semi-real,B-RM TC,DEWS / best,10,0.5872788761706556
+Semi-real,B-RM TC,DEWS / best,20,0.6742976066597294
+Semi-real,B-RM TC,DEWS / best,30,0.6702653485952134
+Semi-real,B-RM TC,DEWS / best,40,0.5758324661810612
+Semi-real,B-RM TC,DEWS / best,60,0.5961238293444329
+Semi-real,B-RM TC,DEWS / best,80,0.5219823100936525
+Semi-real,B-RM TC,Huang / best,10,0.5647762747138397
+Semi-real,B-RM TC,Huang / best,20,0.6753381893860565
+Semi-real,B-RM TC,Huang / best,30,0.6584287200832467
+Semi-real,B-RM TC,Huang / best,40,0.6404786680541104
+Semi-real,B-RM TC,Huang / best,60,0.49219562955254953
+Semi-real,B-RM TC,Huang / best,80,0.5954734651404788
+Semi-real,B-RM TC,TabPFN / 1c,10,0.5058263971462544
+Semi-real,B-RM TC,TabPFN / 1c,20,0.5035671819262783
+Semi-real,B-RM TC,TabPFN / 1c,30,0.5013079667063021
+Semi-real,B-RM TC,TabPFN / 1c,40,0.49369797859690845
+Semi-real,B-RM TC,TabPFN / 1c,60,0.48061831153388823
+Semi-real,B-RM TC,TabPFN / 1c,80,0.4763376932223543
+Semi-real,B-RM TC,TabPFN / 2c,10,0.7828775267538644
+Semi-real,B-RM TC,TabPFN / 2c,20,0.7750297265160524
+Semi-real,B-RM TC,TabPFN / 2c,30,0.7774078478002379
+Semi-real,B-RM TC,TabPFN / 2c,40,0.7611177170035671
+Semi-real,B-RM TC,TabPFN / 2c,60,0.7086801426872771
+Semi-real,B-RM TC,TabPFN / 2c,80,0.643281807372176
+Semi-real,B-RM TC,TipPFN / 0c,10,0.8371488033298646
+Semi-real,B-RM TC,TipPFN / 0c,20,0.8267429760665973
+Semi-real,B-RM TC,TipPFN / 0c,30,0.8137356919875132
+Semi-real,B-RM TC,TipPFN / 0c,40,0.8168574401664932
+Semi-real,B-RM TC,TipPFN / 0c,60,0.7848163265306123
+Semi-real,B-RM TC,TipPFN / 0c,80,0.8089965397923876
+Semi-real,B-RM TC,TipPFN / 1c,10,0.9362643080124868
+Semi-real,B-RM TC,TipPFN / 1c,20,0.9487513007284077
+Semi-real,B-RM TC,TipPFN / 1c,30,0.9603277835587928
+Semi-real,B-RM TC,TipPFN / 1c,40,0.9549947970863683
+Semi-real,B-RM TC,TipPFN / 1c,60,0.9284897959183673
+Semi-real,B-RM TC,TipPFN / 1c,80,0.9750865051903113
+Semi-real,B-RM TC,TipPFN / 2c,10,0.9677419354838708
+Semi-real,B-RM TC,TipPFN / 2c,20,0.9687825182101977
+Semi-real,B-RM TC,TipPFN / 2c,30,0.9690426638917794
+Semi-real,B-RM TC,TipPFN / 2c,40,0.9750260145681582
+Semi-real,B-RM TC,TipPFN / 2c,60,0.9632653061224492
+Semi-real,B-RM TC,TipPFN / 2c,80,0.9346020761245674
+Semi-real,B-RM TC,Zhuge / best,10,0.5780437044745057
+Semi-real,B-RM TC,Zhuge / best,20,0.5863683662851198
+Semi-real,B-RM TC,Zhuge / best,30,0.6019771071800208
+Semi-real,B-RM TC,Zhuge / best,40,0.5845473465140479
+Semi-real,B-RM TC,Zhuge / best,60,0.5100408163265306
+Semi-real,B-RM TC,Zhuge / best,80,0.5560553633217993
+Semi-real,B-SEIRx,Bury / best,10,0.4974288337924701
+Semi-real,B-SEIRx,Bury / best,20,0.4412304866850321
+Semi-real,B-SEIRx,Bury / best,30,0.4765840220385675
+Semi-real,B-SEIRx,Bury / best,40,0.41372819100091834
+Semi-real,B-SEIRx,Bury / best,60,0.5
+Semi-real,B-SEIRx,Bury / best,80,0.47800000000000004
+Semi-real,B-SEIRx,DEWS / best,10,0.5271349862258954
+Semi-real,B-SEIRx,DEWS / best,20,0.5313590449954086
+Semi-real,B-SEIRx,DEWS / best,30,0.5437098255280073
+Semi-real,B-SEIRx,DEWS / best,40,0.45013774104683196
+Semi-real,B-SEIRx,DEWS / best,60,0.4852617079889807
+Semi-real,B-SEIRx,DEWS / best,80,0.45275482093663905
+Semi-real,B-SEIRx,Huang / best,10,0.5606978879706151
+Semi-real,B-SEIRx,Huang / best,20,0.33833792470156104
+Semi-real,B-SEIRx,Huang / best,30,0.6405876951331496
+Semi-real,B-SEIRx,Huang / best,40,0.5455463728191001
+Semi-real,B-SEIRx,Huang / best,60,0.44623507805325985
+Semi-real,B-SEIRx,Huang / best,80,0.5132231404958678
+Semi-real,B-SEIRx,TabPFN / 1c,10,0.5002958579881657
+Semi-real,B-SEIRx,TabPFN / 1c,20,0.5056213017751479
+Semi-real,B-SEIRx,TabPFN / 1c,30,0.5008875739644971
+Semi-real,B-SEIRx,TabPFN / 1c,40,0.49023668639053264
+Semi-real,B-SEIRx,TabPFN / 1c,60,0.486094674556213
+Semi-real,B-SEIRx,TabPFN / 1c,80,0.4855029585798817
+Semi-real,B-SEIRx,TabPFN / 2c,10,0.7591715976331361
+Semi-real,B-SEIRx,TabPFN / 2c,20,0.7142011834319527
+Semi-real,B-SEIRx,TabPFN / 2c,30,0.697041420118343
+Semi-real,B-SEIRx,TabPFN / 2c,40,0.6982248520710058
+Semi-real,B-SEIRx,TabPFN / 2c,60,0.6071005917159763
+Semi-real,B-SEIRx,TabPFN / 2c,80,0.6366863905325443
+Semi-real,B-SEIRx,TipPFN / 0c,10,0.6881542699724518
+Semi-real,B-SEIRx,TipPFN / 0c,20,0.5782369146005509
+Semi-real,B-SEIRx,TipPFN / 0c,30,0.5627640036730945
+Semi-real,B-SEIRx,TipPFN / 0c,40,0.5418732782369146
+Semi-real,B-SEIRx,TipPFN / 0c,60,0.5636363636363637
+Semi-real,B-SEIRx,TipPFN / 0c,80,0.5559999999999999
+Semi-real,B-SEIRx,TipPFN / 1c,10,0.8126262626262626
+Semi-real,B-SEIRx,TipPFN / 1c,20,0.8167125803489439
+Semi-real,B-SEIRx,TipPFN / 1c,30,0.8284664830119375
+Semi-real,B-SEIRx,TipPFN / 1c,40,0.8680440771349863
+Semi-real,B-SEIRx,TipPFN / 1c,60,0.8646694214876034
+Semi-real,B-SEIRx,TipPFN / 1c,80,0.743
+Semi-real,B-SEIRx,TipPFN / 2c,10,0.9203856749311294
+Semi-real,B-SEIRx,TipPFN / 2c,20,0.9108356290174472
+Semi-real,B-SEIRx,TipPFN / 2c,30,0.9222222222222223
+Semi-real,B-SEIRx,TipPFN / 2c,40,0.9408631772268137
+Semi-real,B-SEIRx,TipPFN / 2c,60,0.9132231404958675
+Semi-real,B-SEIRx,TipPFN / 2c,80,0.825
+Semi-real,B-SEIRx,Zhuge / best,10,0.3654729109274564
+Semi-real,B-SEIRx,Zhuge / best,20,0.3837465564738292
+Semi-real,B-SEIRx,Zhuge / best,30,0.3390266299357208
+Semi-real,B-SEIRx,Zhuge / best,40,0.2914600550964187
+Semi-real,B-SEIRx,Zhuge / best,60,0.4512396694214876
+Semi-real,B-SEIRx,Zhuge / best,80,0.458
+Semi-real,R-AMOC,Bury / best,10,0.43098958333333326
+Semi-real,R-AMOC,Bury / best,20,0.008290816326530616
+Semi-real,R-AMOC,Bury / best,30,0.001913265306122454
+Semi-real,R-AMOC,Bury / best,40,0.0
+Semi-real,R-AMOC,Bury / best,60,0.01836734693877552
+Semi-real,R-AMOC,Bury / best,80,0.15502958579881657
+Semi-real,R-AMOC,DEWS / best,10,0.4188456632653061
+Semi-real,R-AMOC,DEWS / best,20,0.20711096938775517
+Semi-real,R-AMOC,DEWS / best,30,0.13376913265306123
+Semi-real,R-AMOC,DEWS / best,40,0.10554846938775513
+Semi-real,R-AMOC,DEWS / best,60,0.24378188775510204
+Semi-real,R-AMOC,DEWS / best,80,0.5137117346938777
+Semi-real,R-AMOC,Huang / best,10,0.4228316326530612
+Semi-real,R-AMOC,Huang / best,20,0.7107780612244898
+Semi-real,R-AMOC,Huang / best,30,0.8518813775510207
+Semi-real,R-AMOC,Huang / best,40,0.8290816326530613
+Semi-real,R-AMOC,Huang / best,60,0.7461734693877552
+Semi-real,R-AMOC,Huang / best,80,0.7128507653061223
+Semi-real,R-AMOC,TabPFN / 1c,10,0.5247933884297521
+Semi-real,R-AMOC,TabPFN / 1c,20,0.506198347107438
+Semi-real,R-AMOC,TabPFN / 1c,30,0.5206611570247934
+Semi-real,R-AMOC,TabPFN / 1c,40,0.4979338842975206
+Semi-real,R-AMOC,TabPFN / 1c,60,0.5475206611570247
+Semi-real,R-AMOC,TabPFN / 1c,80,0.5309917355371901
+Semi-real,R-AMOC,TabPFN / 2c,10,0.7148760330578512
+Semi-real,R-AMOC,TabPFN / 2c,20,0.6549586776859505
+Semi-real,R-AMOC,TabPFN / 2c,30,0.6590909090909091
+Semi-real,R-AMOC,TabPFN / 2c,40,0.5929752066115703
+Semi-real,R-AMOC,TabPFN / 2c,60,0.6611570247933883
+Semi-real,R-AMOC,TabPFN / 2c,80,0.640495867768595
+Semi-real,R-AMOC,TipPFN / 0c,10,0.38169642857142866
+Semi-real,R-AMOC,TipPFN / 0c,20,0.023596938775510213
+Semi-real,R-AMOC,TipPFN / 0c,30,0.06042729591836735
+Semi-real,R-AMOC,TipPFN / 0c,40,0.0950255102040816
+Semi-real,R-AMOC,TipPFN / 0c,60,0.3533061224489796
+Semi-real,R-AMOC,TipPFN / 0c,80,0.6284023668639053
+Semi-real,R-AMOC,TipPFN / 1c,10,0.7469706632653061
+Semi-real,R-AMOC,TipPFN / 1c,20,0.7337372448979592
+Semi-real,R-AMOC,TipPFN / 1c,30,0.7608418367346939
+Semi-real,R-AMOC,TipPFN / 1c,40,0.792251275510204
+Semi-real,R-AMOC,TipPFN / 1c,60,0.8242040816326529
+Semi-real,R-AMOC,TipPFN / 1c,80,0.8346153846153846
+Semi-real,R-AMOC,TipPFN / 2c,10,0.9212372448979591
+Semi-real,R-AMOC,TipPFN / 2c,20,0.904655612244898
+Semi-real,R-AMOC,TipPFN / 2c,30,0.9056122448979591
+Semi-real,R-AMOC,TipPFN / 2c,40,0.9158163265306122
+Semi-real,R-AMOC,TipPFN / 2c,60,0.9211428571428572
+Semi-real,R-AMOC,TipPFN / 2c,80,0.9124260355029585
+Semi-real,R-AMOC,Zhuge / best,10,0.5235969387755102
+Semi-real,R-AMOC,Zhuge / best,20,0.0025510204081632694
+Semi-real,R-AMOC,Zhuge / best,30,0.0
+Semi-real,R-AMOC,Zhuge / best,40,0.0
+Semi-real,R-AMOC,Zhuge / best,60,0.023020408163265314
+Semi-real,R-AMOC,Zhuge / best,80,0.1254437869822485
+Semi-real,R-Bautin,Bury / best,10,0.7016012396694215
+Semi-real,R-Bautin,Bury / best,20,0.27945362718089994
+Semi-real,R-Bautin,Bury / best,30,0.15895316804407714
+Semi-real,R-Bautin,Bury / best,40,0.17231404958677685
+Semi-real,R-Bautin,Bury / best,60,0.18632478632478633
+Semi-real,R-Bautin,Bury / best,80,0.34888888888888886
+Semi-real,R-Bautin,DEWS / best,10,0.626985766758494
+Semi-real,R-Bautin,DEWS / best,20,0.47024793388429736
+Semi-real,R-Bautin,DEWS / best,30,0.3683080808080808
+Semi-real,R-Bautin,DEWS / best,40,0.37207300275482097
+Semi-real,R-Bautin,DEWS / best,60,0.39357208448117537
+Semi-real,R-Bautin,DEWS / best,80,0.47677915518824615
+Semi-real,R-Bautin,Huang / best,10,0.8848484848484851
+Semi-real,R-Bautin,Huang / best,20,0.6677685950413222
+Semi-real,R-Bautin,Huang / best,30,0.5211891643709825
+Semi-real,R-Bautin,Huang / best,40,0.4310835629017447
+Semi-real,R-Bautin,Huang / best,60,0.288475665748393
+Semi-real,R-Bautin,Huang / best,80,0.4325298438934803
+Semi-real,R-Bautin,TabPFN / 1c,10,0.41782322863403937
+Semi-real,R-Bautin,TabPFN / 1c,20,0.39663988312636966
+Semi-real,R-Bautin,TabPFN / 1c,30,0.39590942293644993
+Semi-real,R-Bautin,TabPFN / 1c,40,0.39678597516435354
+Semi-real,R-Bautin,TabPFN / 1c,60,0.40657414170927686
+Semi-real,R-Bautin,TabPFN / 1c,80,0.40934989043097153
+Semi-real,R-Bautin,TabPFN / 2c,10,0.5074506939371803
+Semi-real,R-Bautin,TabPFN / 2c,20,0.4972972972972974
+Semi-real,R-Bautin,TabPFN / 2c,30,0.48860482103725345
+Semi-real,R-Bautin,TabPFN / 2c,40,0.48181154127100073
+Semi-real,R-Bautin,TabPFN / 2c,60,0.47370343316289265
+Semi-real,R-Bautin,TabPFN / 2c,80,0.4825420014609203
+Semi-real,R-Bautin,TipPFN / 0c,10,0.8159894398530764
+Semi-real,R-Bautin,TipPFN / 0c,20,0.5469237832874196
+Semi-real,R-Bautin,TipPFN / 0c,30,0.17874196510560147
+Semi-real,R-Bautin,TipPFN / 0c,40,0.0688475665748393
+Semi-real,R-Bautin,TipPFN / 0c,60,0.040828402366863914
+Semi-real,R-Bautin,TipPFN / 0c,80,0.19555555555555554
+Semi-real,R-Bautin,TipPFN / 1c,10,0.5613177226813592
+Semi-real,R-Bautin,TipPFN / 1c,20,0.5498852157943066
+Semi-real,R-Bautin,TipPFN / 1c,30,0.5236685032139577
+Semi-real,R-Bautin,TipPFN / 1c,40,0.49932277318640966
+Semi-real,R-Bautin,TipPFN / 1c,60,0.5095989480604866
+Semi-real,R-Bautin,TipPFN / 1c,80,0.6113333333333333
+Semi-real,R-Bautin,TipPFN / 2c,10,0.7445133149678604
+Semi-real,R-Bautin,TipPFN / 2c,20,0.7367539026629937
+Semi-real,R-Bautin,TipPFN / 2c,30,0.7084940312213039
+Semi-real,R-Bautin,TipPFN / 2c,40,0.6737947658402205
+Semi-real,R-Bautin,TipPFN / 2c,60,0.6585798816568048
+Semi-real,R-Bautin,TipPFN / 2c,80,0.6748888888888889
+Semi-real,R-Bautin,Zhuge / best,10,0.2516299357208448
+Semi-real,R-Bautin,Zhuge / best,20,0.1376951331496786
+Semi-real,R-Bautin,Zhuge / best,30,0.1416666666666667
+Semi-real,R-Bautin,Zhuge / best,40,0.14513314967860425
+Semi-real,R-Bautin,Zhuge / best,60,0.18231426692965155
+Semi-real,R-Bautin,Zhuge / best,80,0.21911111111111112
+Semi-real,R-Compost,Bury / best,10,0.7645883723013527
+Semi-real,R-Compost,Bury / best,20,0.8271947505150945
+Semi-real,R-Compost,Bury / best,30,0.819201827465735
+Semi-real,R-Compost,Bury / best,40,0.7609200035832662
+Semi-real,R-Compost,Bury / best,60,0.7461260330578513
+Semi-real,R-Compost,Bury / best,80,0.4418333333333333
+Semi-real,R-Compost,DEWS / best,10,0.23270626175759204
+Semi-real,R-Compost,DEWS / best,20,0.37160709486697135
+Semi-real,R-Compost,DEWS / best,30,0.5190405804891158
+Semi-real,R-Compost,DEWS / best,40,0.6588013974737973
+Semi-real,R-Compost,DEWS / best,60,0.6365090029561945
+Semi-real,R-Compost,DEWS / best,80,0.4696586938994895
+Semi-real,R-Compost,Huang / best,10,0.983606557377049
+Semi-real,R-Compost,Huang / best,20,0.8098360655737705
+Semi-real,R-Compost,Huang / best,30,0.6309056705186777
+Semi-real,R-Compost,Huang / best,40,0.6776672937382425
+Semi-real,R-Compost,Huang / best,60,0.48809459822628315
+Semi-real,R-Compost,Huang / best,80,0.4781510346681001
+Semi-real,R-Compost,TabPFN / 1c,10,0.476378772112383
+Semi-real,R-Compost,TabPFN / 1c,20,0.46763787721123845
+Semi-real,R-Compost,TabPFN / 1c,30,0.4785639958376692
+Semi-real,R-Compost,TabPFN / 1c,40,0.4766909469302809
+Semi-real,R-Compost,TabPFN / 1c,60,0.4704474505723205
+Semi-real,R-Compost,TabPFN / 1c,80,0.46451612903225803
+Semi-real,R-Compost,TabPFN / 2c,10,0.5012486992715921
+Semi-real,R-Compost,TabPFN / 2c,20,0.49937565036420395
+Semi-real,R-Compost,TabPFN / 2c,30,0.4972944849115505
+Semi-real,R-Compost,TabPFN / 2c,40,0.48033298647242456
+Semi-real,R-Compost,TabPFN / 2c,60,0.49562955254942764
+Semi-real,R-Compost,TabPFN / 2c,80,0.4858480749219563
+Semi-real,R-Compost,TipPFN / 0c,10,0.7549314700349369
+Semi-real,R-Compost,TipPFN / 0c,20,0.8227089492072024
+Semi-real,R-Compost,TipPFN / 0c,30,0.841521096479441
+Semi-real,R-Compost,TipPFN / 0c,40,0.7587476484815909
+Semi-real,R-Compost,TipPFN / 0c,60,0.7834710743801653
+Semi-real,R-Compost,TipPFN / 0c,80,0.64
+Semi-real,R-Compost,TipPFN / 1c,10,0.675571083042193
+Semi-real,R-Compost,TipPFN / 1c,20,0.6721983337812415
+Semi-real,R-Compost,TipPFN / 1c,30,0.637866165009406
+Semi-real,R-Compost,TipPFN / 1c,40,0.5906879871002418
+Semi-real,R-Compost,TipPFN / 1c,60,0.5761105371900826
+Semi-real,R-Compost,TipPFN / 1c,80,0.584
+Semi-real,R-Compost,TipPFN / 2c,10,0.7124563289438324
+Semi-real,R-Compost,TipPFN / 2c,20,0.7259070142434829
+Semi-real,R-Compost,TipPFN / 2c,30,0.7020962106960495
+Semi-real,R-Compost,TipPFN / 2c,40,0.6539639881752217
+Semi-real,R-Compost,TipPFN / 2c,60,0.6164772727272727
+Semi-real,R-Compost,TipPFN / 2c,80,0.5807499999999999
+Semi-real,R-Compost,Zhuge / best,10,0.5081967213114754
+Semi-real,R-Compost,Zhuge / best,20,0.5081967213114754
+Semi-real,R-Compost,Zhuge / best,30,0.5081967213114754
+Semi-real,R-Compost,Zhuge / best,40,0.5081967213114754
+Semi-real,R-Compost,Zhuge / best,60,0.5072314049586776
+Semi-real,R-Compost,Zhuge / best,80,0.49525000000000013
+Semi-real,R-SN,Bury / best,10,0.3639781558496114
+Semi-real,R-SN,Bury / best,20,0.31350556605755087
+Semi-real,R-SN,Bury / best,30,0.30934677588741855
+Semi-real,R-SN,Bury / best,40,0.3256458727158161
+Semi-real,R-SN,Bury / best,60,0.3909735349716447
+Semi-real,R-SN,Bury / best,80,0.42239583333333347
+Semi-real,R-SN,DEWS / best,10,0.4315164881327453
+Semi-real,R-SN,DEWS / best,20,0.3956836798991808
+Semi-real,R-SN,DEWS / best,30,0.4126339004410838
+Semi-real,R-SN,DEWS / best,40,0.4107645452636001
+Semi-real,R-SN,DEWS / best,60,0.43869985297206454
+Semi-real,R-SN,DEWS / best,80,0.5506406217181264
+Semi-real,R-SN,Huang / best,10,0.2816425120772947
+Semi-real,R-SN,Huang / best,20,0.3236925015752994
+Semi-real,R-SN,Huang / best,30,0.28710354967443813
+Semi-real,R-SN,Huang / best,40,0.30302457466918714
+Semi-real,R-SN,Huang / best,60,0.2581390464188196
+Semi-real,R-SN,Huang / best,80,0.1867044738500315
+Semi-real,R-SN,TabPFN / 1c,10,0.37620408163265306
+Semi-real,R-SN,TabPFN / 1c,20,0.333265306122449
+Semi-real,R-SN,TabPFN / 1c,30,0.3175102040816326
+Semi-real,R-SN,TabPFN / 1c,40,0.31938775510204076
+Semi-real,R-SN,TabPFN / 1c,60,0.329265306122449
+Semi-real,R-SN,TabPFN / 1c,80,0.33236734693877557
+Semi-real,R-SN,TabPFN / 2c,10,0.581673469387755
+Semi-real,R-SN,TabPFN / 2c,20,0.5555510204081633
+Semi-real,R-SN,TabPFN / 2c,30,0.5535102040816327
+Semi-real,R-SN,TabPFN / 2c,40,0.5882857142857143
+Semi-real,R-SN,TabPFN / 2c,60,0.5864081632653062
+Semi-real,R-SN,TabPFN / 2c,80,0.5515510204081633
+Semi-real,R-SN,TipPFN / 0c,10,0.6973955051459776
+Semi-real,R-SN,TipPFN / 0c,20,0.6026465028355388
+Semi-real,R-SN,TipPFN / 0c,30,0.5860113421550095
+Semi-real,R-SN,TipPFN / 0c,40,0.5676538542323042
+Semi-real,R-SN,TipPFN / 0c,60,0.6383742911153119
+Semi-real,R-SN,TipPFN / 0c,80,0.7713541666666668
+Semi-real,R-SN,TipPFN / 1c,10,0.8061331653014072
+Semi-real,R-SN,TipPFN / 1c,20,0.7914303717706365
+Semi-real,R-SN,TipPFN / 1c,30,0.7664566267590842
+Semi-real,R-SN,TipPFN / 1c,40,0.7850451585801302
+Semi-real,R-SN,TipPFN / 1c,60,0.8016540642722116
+Semi-real,R-SN,TipPFN / 1c,80,0.8621527777777777
+Semi-real,R-SN,TipPFN / 2c,10,0.9164251207729468
+Semi-real,R-SN,TipPFN / 2c,20,0.88624238605335
+Semi-real,R-SN,TipPFN / 2c,30,0.862738920394875
+Semi-real,R-SN,TipPFN / 2c,40,0.8544633480361268
+Semi-real,R-SN,TipPFN / 2c,60,0.9201323251417769
+Semi-real,R-SN,TipPFN / 2c,80,0.9097222222222223
+Semi-real,R-SN,Zhuge / best,10,0.06549044318420502
+Semi-real,R-SN,Zhuge / best,20,0.035181684520058806
+Semi-real,R-SN,Zhuge / best,30,0.04152488972904851
+Semi-real,R-SN,Zhuge / best,40,0.04692291535391722
+Semi-real,R-SN,Zhuge / best,60,0.11644612476370508
+Semi-real,R-SN,Zhuge / best,80,0.17743055555555562

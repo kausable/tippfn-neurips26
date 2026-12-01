@@ -1,0 +1,37 @@
+# Scaling-study model d_model=256 (8,437,603 parameters): recipe of the reported checkpoint
+# (step 17,000 of a 175,000-step schedule).
+# Differences from configs/train_paper.yaml (d_model=1280):
+#   - trained on the first 200,000 training samples (sample_limit), not all 274,488;
+#   - the schedule length keeps the paper's budget of 33.6M views (steps x global batch);
+#   - lr 6.25e-4 instead of 1e-2 (d256 diverged at higher learning rates), warmup 2,000 steps;
+#   - 3 data ranks x 64 = 192 views per step instead of 4 x 42 = 168;
+#   - the reported checkpoint is the lowest-validation-loss one, before the run diverged at ~21k steps.
+#   torchrun --nproc-per-node 3 -m tippfn.train configs/train_scaling_d256.yaml --data '<shards>/*.npz'
+data: data/sde-tipping-v2-train/*.npz
+out_dir: runs/scaling-d256
+model:
+  d_model: 256
+optim:
+  lr: 0.000625
+  weight_decay: 0.01
+  momentum: 0.95
+  nesterov: true
+  ns_steps: 5
+  eps: 1.0e-7
+  betas: [0.9, 0.999]
+  warmup_steps: 2000
+  schedule_steps: 175000
+  min_lr_scale: 0.1
+stop_step: 17000
+batch_size: 64  # per data rank
+global_batch_size: 192  # 3 data ranks x 64; ranks = processes x accumulation steps
+sample_limit: 200000  # first 200,000 of the 274,488 training samples
+views_per_sample: 8
+rdtc_weight: 1.0
+signal_weight: 0.2
+grad_clip: 1.0
+precision: bf16
+checkpoint_every: 1000
+log_every: 50
+num_workers: 1
+seed: 0

@@ -1,0 +1,20 @@
+# Tiny CPU run to check the training loop end to end.
+#   uv run python -m tippfn.train configs/train_smoke.yaml --data '<shards>/*.npz'
+data: data/sde-tipping-v2-train/*.npz
+out_dir: runs/smoke
+model:
+  d_model: 32
+  num_layers: 2
+  num_heads: 4
+optim:
+  warmup_steps: 5
+  schedule_steps: 40
+stop_step: 20
+batch_size: 2
+global_batch_size: 2
+views_per_sample: 2
+precision: fp32
+checkpoint_every: 10
+log_every: 5
+num_workers: 0
+seed: 0

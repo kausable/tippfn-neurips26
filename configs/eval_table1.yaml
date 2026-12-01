@@ -1,0 +1,83 @@
+# Evaluation grids of the paper's Table 1 runs, used by scripts/evaluate.py.
+#
+# Per run: the evaluation protocol (tippfn.evaluation.windowing.PROTOCOLS); the
+# grid axes, in the order the paper's score files list them (lead times come
+# from the protocol); the number of shards the paper split each setting's items
+# into; and the AUROC subsampling repeats. Axis order and shards fix the row order
+# of the score file, and with it the AUROC subsamples. Only the settings Table 1 reads are listed.
+# `samples: N` evaluates only the first N samples of the set (all if absent): the
+# paper evaluated the first 128 of the 1024 samples of each synthetic set.
+# `synthetic` is the grid of every synthetic set of configs/eval_sets.yaml
+# (`--run <set name>`).
+# `tabpfn_keep_fraction: 0.5`: on the synthetic sets the paper scored TabPFN on
+# half of each shard's items (see scripts/evaluate.py kept_items).
+
+synthetic:
+  protocol: synthetic
+  samples: 128
+  axes:
+    window_size: [128]
+    features: [16]
+    context: [0, 1, 2]
+  shards: 4
+  repeats: 10
+  tabpfn_keep_fraction: 0.5
+
+tac:
+  protocol: tac
+  axes:
+    context: [0, 1, 2]
+    features: [0, 1, 3]
+    seed: [42, 43, 44, 45, 46]
+    window_size: [128]
+  shards: 4
+  repeats: 10
+
+daphnia:
+  protocol: daphnia
+  axes:
+    context: [0, 1, 2]
+    seed: [42, 43, 44, 45, 46, 47, 48, 49]
+    window_size: [8, 12, 16]
+  shards: 1
+  repeats: 10
+
+# SWEC context 0 was a separate run with six seeds and 20 AUROC repeats.
+swec-0c:
+  protocol: swec
+  axes:
+    context: [0]
+    seed: [42, 43, 44, 45, 46, 47]
+    window_size: [128]
+  shards: 1
+  repeats: 20
+
+swec-12c:
+  protocol: swec
+  axes:
+    context: [1, 2]
+    seed: [42, 43, 44]
+    window_size: [128]
+  shards: 1
+  repeats: 10
+
+# Models of the scaling study, evaluated with the runs above
+# (`scripts/evaluate.py --weights d96 ...`): released weights (Hugging Face Hub
+# repo id), training recipe and parameter count.
+models:
+  d256:
+    weights: <hub-org>/tippfn-d256
+    train_config: configs/train_scaling_d256.yaml
+    parameters: 8437603
+  d96:
+    weights: <hub-org>/tippfn-d96
+    train_config: configs/train_scaling_d96.yaml
+    parameters: 1198083
+  d32:
+    weights: <hub-org>/tippfn-d32
+    train_config: configs/train_scaling_d32.yaml
+    parameters: 137283
+  d16:
+    weights: <hub-org>/tippfn-d16
+    train_config: configs/train_scaling_d16.yaml
+    parameters: 35923

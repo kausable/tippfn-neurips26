@@ -1,0 +1,23 @@
+# Released evaluation sets and the Table 1 reference values, read by
+# scripts/evaluate.py, scripts/make_table1.py and scripts/figures/table1.py.
+# To move to other sets or references, change the names or files here.
+hub_repo: kausable/tippfn-neurips26-eval  # Hugging Face dataset repo, file <name>.npz per set
+revision: null  # branch, tag or commit of hub_repo; null: latest
+# Synthetic sets: scored per system and run with the `synthetic` grid of
+# configs/eval_table1.yaml.
+synthetic: [v3-synth, v3-systems-bif, v3-systems-rate]
+real: [tac, daphnia]
+# SHA-256 of each released file; scripts/evaluate.py checks a downloaded set
+# against it. The synthetic sets have 1024 samples each; Table 1 evaluates the
+# first 128.
+sha256:
+  v3-synth: 5cb0659b867ec88deb376cc8b656d62edae3e134b39669809b015df06b58e1af
+  v3-systems-bif: 2049c947242ba6ea82420733ae65b0da4aaf82f45ca592bfadd6dabf47c9cf11
+  v3-systems-rate: 8ad71b21b9e4b39ae08816bfac2391391a0e89d2f3ee6e9ac82556361da1901a
+  tac: 2c9c12b77d7e5fc9c66498e3a0f29b053c278d63dcb3fe0eb6b9704bc8159afa
+  daphnia: 2a23b2eadbd1c8ff54495440eab529ff03baa2b284807e52a8b7405c4ede618a
+# Reference values: Table 1 of the paper.
+reference:
+  cells: reference/auroc_cells_tippfn.csv  # TipPFN AUROC cells, make_table1.py default
+  table1: reference/table1_tippfn.csv  # TipPFN columns of Table 1
+  table1_lead_time: reference/table1_auroc_lead_time.csv  # all columns, per lead time
