@@ -5,7 +5,7 @@ computed over a rolling window of ``rolling_fraction`` times the series length;
 the score is Kendall's tau-b between time and the indicator series, so a rising
 indicator gives a score close to 1. The paper reported ``var_tau``.
 
-Adapted from DEWS by Juan Nathaniel (https://github.com/juannat7/dews).
+Adapted from DEWS by Juan Nathaniel.
 """
 
 from __future__ import annotations

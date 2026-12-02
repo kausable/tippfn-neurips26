@@ -226,7 +226,7 @@ uv sync --extra baselines --extra tabpfn
 
 | Column | Module | Score (Table 1) | Source of code / weights | Licence | Extra |
 |---|---|---|---|---|---|
-| EWS | `ews` | `dews:w<W>:var_tau` | NumPy port of the indicators of [juannat7/dews](https://github.com/juannat7/dews) (rolling variance, AR(1), restoring rate; Kendall's tau-b) | Apache-2.0 (this repository) | none |
+| EWS | `ews` | `dews:w<W>:var_tau` | NumPy port of the DEWS indicators by Juan Nathaniel (rolling variance, AR(1), restoring rate; Kendall's tau-b) | Apache-2.0 (this repository) | none |
 | Bury et al. (2021) | `bury` | `bury:resample:w<W>:prob_tip` | [ThomasMBury/ewstools](https://github.com/ThomasMBury/ewstools) @ `67d83c2`, `saved_classifiers/bury_pnas_21/len500/`, 6 of 20 checkpoints; not mirrored here | `ewstools` is MIT; the same classifiers are also published in [ThomasMBury/deep-early-warnings-pnas](https://github.com/ThomasMBury/deep-early-warnings-pnas) under CC BY-NC-SA 4.0 (non-commercial) | `baselines` |
 | Zhuge et al. (2025) | `zhuge` | `zhuge:rdtc:resample:w<W>:signed_tip_margin` | [zhugchzo/dl_occurrence_tipping](https://github.com/zhugchzo/dl_occurrence_tipping) @ `70e48e6`, `dl_model/best_model_{1..10}.keras` | MIT | `baselines` |
 | Huang et al. (2024) | `huang` | `huang:resample:w<W>:prob_tip` | architecture re-implemented from the authors' notebooks in [Zenodo 13939234](https://doi.org/10.5281/zenodo.13939234); checkpoint trained with a port of that notebook on its data, given by `$TIPPFN_HUANG_CHECKPOINT` | code and data CC BY 4.0 | none (PyTorch) |

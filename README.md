@@ -1,5 +1,10 @@
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/kausable-logo-dark.svg">
+  <img src="docs/assets/kausable-logo-light.svg" alt="kausable" width="140">
+</picture>
+
 <h1>TipPFN: In-context learning to predict critical transitions in dynamical systems</h1>
 
 <p>
